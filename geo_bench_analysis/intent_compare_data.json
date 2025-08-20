@@ -1,0 +1,4490 @@
+{
+  "metadata": {
+    "timestamp": "2025-08-19T03:41:52.732642",
+    "total_queries": 306,
+    "completed_queries": 306,
+    "model": "sonar",
+    "k": 5,
+    "n_samples": 2
+  },
+  "results": [
+   
+    {
+      "query": "스킨케어 베스트 추천",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 베스트 추천",
+          "model": "sonar",
+          "answer_text": "2025년 스킨케어 베스트 추천 제품으로는 다음과 같은 제품들이 주목받고 있습니다.\n\n- **라로슈포제 히알루 B5 세럼**: 히알루론산과 비타민 B5가 결합되어 피부에 수분을 공급하고 피부 장벽을 회복하며 탄력을 높여주는 안티에이징 세럼으로, 민감한 피부에도 적합합니다[1].\n\n- **라로슈포제 멜라 B3 세럼**: 니아신아마이드가 함유되어 기미, 피부 노화, 여드름 자국 개선에 효과적인 브라이트닝 세럼입니다[1].\n\n- **눅스 슈퍼 세럼**: 히알루론산과 식물성 오일 미세 구슬이 주름, 탄력, 피부 잡티 개선에 도움을 주는 만능 안티에이징 세럼입니다[1].\n\n- **피지오겔 레드 수딩 AI 리페어 크림**: 건조한 피부에 보습과 진정 효과를 주며 손상된 피부장벽 복원에 특화된 크림입니다[2].\n\n- **디오디너리 사카로미세스 퍼멘트 30% 밀키 토너**: 자극 없는 발효 각질 제거 성분으로 피부 결을 매끄럽고 화사하게 가꿔줍니다[2].\n\n- **조선미녀 맑은쌀채운토너**: 수분 공급과 피지 흡착, 모공 케어 기능을 갖춘 토너로, 흔들어 사용하는 제품입니다[2].\n\n- **코스알엑스 더 6 펩타이드 스킨 부스터 세럼**: 6가지 펩타이드가 탄력, 주름, 진정, 모공 등 복합적인 피부 고민을 해결합니다[2].\n\n- **닥터자르트 세라마이딘™ 스킨 베리어 모이스처라이징 크림**: 세라마이드와 판테놀이 풍부해 건성 피부에 보습과 영양을 주고 피부 회복에 도움을 줍니다[4].\n\n- **조선미녀 레드빈 하이드로 부스트 모이스처라이저**: 지성 피부용으로 팥 추출물의 사포닌과 3가지 펩타이드가 유분 조절과 탄력 케어를 돕습니다[4].\n\n- **라운드랩 자작나무 수분 크림**: 복합성 피부용으로 자작나무 수액, 모링가씨 오일, 알로에 베라, 강황 추출물이 수분 공급과 진정 효과를 제공합니다[4].\n\n또한, 2025년 스킨케어 트렌드로는 **바쿠치올** 성분이 레티놀 대체제로 각광받고 있으며, 자극이 적고 민감한 피부에도 적합한 안티에이징 효과가 기대됩니다[3].\n\n이 외에도 2025년 스킨케어 후보템 총정리 영상에서는 토너, 세럼, 젤크림 세트 등 다양한 제품 조합을 추천하고 있으니 참고할 수 있습니다[5].",
+          "search_results": [
+            {
+              "title": "파리 몽쥬약국에서 꼭 사야되는 2025년 트렌디한 뷰티 스킨 ...",
+              "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020",
+              "date": "2025-01-03",
+              "last_updated": "2025-04-11"
+            },
+            {
+              "title": "2024 베스트 오브 뷰티의 위너 '스킨케어' - 얼루어 코리아 (Allure Korea)",
+              "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/",
+              "date": "2024-09-25",
+              "last_updated": "2025-05-06"
+            },
+            {
+              "title": "[화장품 기획] 2025년 스킨케어 트렌드 - 바쿠치올",
+              "url": "https://brunch.co.kr/@@2oh6/6",
+              "date": "2025-03-02",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "글로벌 미디어가 선택한 2024 베스트 K-스킨 케어는? - THE BOUTIQUE",
+              "url": "https://boutique.chosun.com/site/data/html_dir/2024/09/30/2024093000250.html",
+              "date": "2024-09-30",
+              "last_updated": "2024-10-29"
+            },
+            {
+              "title": "'이거 계속 써도 되요??' 🔁 2025 스킨케어 후보템 총정리",
+              "url": "https://www.youtube.com/watch?v=5GogGXAyhHg",
+              "date": "2025-08-10",
+              "last_updated": "2025-08-13"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 151,
+                "end": 154,
+                "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+              },
+              {
+                "bracket": 1,
+                "start": 231,
+                "end": 234,
+                "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+              },
+              {
+                "bracket": 1,
+                "start": 313,
+                "end": 316,
+                "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+              },
+              {
+                "bracket": 2,
+                "start": 391,
+                "end": 394,
+                "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/"
+              },
+              {
+                "bracket": 2,
+                "start": 472,
+                "end": 475,
+                "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/"
+              },
+              {
+                "bracket": 2,
+                "start": 544,
+                "end": 547,
+                "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/"
+              },
+              {
+                "bracket": 2,
+                "start": 626,
+                "end": 629,
+                "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/"
+              },
+              {
+                "bracket": 4,
+                "start": 718,
+                "end": 721,
+                "url": "https://boutique.chosun.com/site/data/html_dir/2024/09/30/2024093000250.html"
+              },
+              {
+                "bracket": 4,
+                "start": 806,
+                "end": 809,
+                "url": "https://boutique.chosun.com/site/data/html_dir/2024/09/30/2024093000250.html"
+              },
+              {
+                "bracket": 4,
+                "start": 898,
+                "end": 901,
+                "url": "https://boutique.chosun.com/site/data/html_dir/2024/09/30/2024093000250.html"
+              },
+              {
+                "bracket": 3,
+                "start": 992,
+                "end": 995,
+                "url": "https://brunch.co.kr/@@2oh6/6"
+              },
+              {
+                "bracket": 5,
+                "start": 1076,
+                "end": 1079,
+                "url": "https://www.youtube.com/watch?v=5GogGXAyhHg"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              4,
+              4,
+              4,
+              3,
+              5
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 4,
+              "4": 3,
+              "3": 1,
+              "5": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.4498645197645265,
+              0.3422268618937093,
+              0.034428302959248355,
+              0.14421625786715472,
+              0.0292640575153611
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 6,
+            "completion_tokens": 720,
+            "total_tokens": 726,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 베스트 추천",
+          "model": "sonar",
+          "answer_text": "2025년 스킨케어 베스트 추천 제품으로는 **라로슈포제의 히알루 B5 세럼과 멜라 B3 세럼**, **에스티 로더의 어드밴스드 나이트 리페어 세럼**, 그리고 **일본 브랜드 SK-II, 시세이도, 하다라보** 등이 대표적입니다.\n\n- **라로슈포제 히알루 B5 세럼**은 히알루론산과 비타민 B5가 결합되어 피부에 깊은 수분을 공급하고 피부 장벽을 강화하며, 민감한 피부에도 적합한 안티에이징 제품입니다. 아침과 저녁에 3-4방울을 얼굴과 목에 바르면 됩니다.  \n- **라로슈포제 멜라 B3 세럼**은 니아신아마이드가 함유되어 기미, 피부 노화, 여드름 자국 개선에 효과적입니다.  \n- **에스티 로더 어드밴스드 나이트 리페어 세럼**은 잔주름, 주름, 건조한 피부 개선에 탁월하며, 꾸준한 사용 시 즉각적이고 장기적인 안티에이징 효과를 제공합니다.  \n- **일본 스킨케어 브랜드**로는 SK-II, 시세이도, 끌레드뽀 보떼 같은 고급 브랜드와 하다라보, 큐렐, 코세 같은 가성비 좋은 데일리 스킨케어 브랜드가 인기가 많습니다. 특히 SK-II의 페이셜 트리트먼트 에센스가 유명합니다.  \n- 올리브영 베스트 제품 중에서는 코스알엑스, 바이오스 하이드로 세라노 디 마스크 등도 건조한 피부에 좋은 제품으로 추천받고 있습니다.\n\n이 외에도 2025년 스킨케어 트렌드는 펩타이드 탄력 세럼, 진생 성분 등이 주목받고 있습니다[1][2][3][4][5].",
+          "search_results": [
+            {
+              "title": "파리 몽쥬약국에서 꼭 사야되는 2025년 트렌디한 뷰티 스킨케어 ...",
+              "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020",
+              "date": "2025-01-03",
+              "last_updated": "2025-04-11"
+            },
+            {
+              "title": "스킨케어 베스트 셀러 - 에스티 로더",
+              "url": "https://www.esteelauder.co.kr/products/26450/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%85%80%EB%9F%AC/skincare-best-sellers",
+              "date": "2025-08-14",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "일본 화장품 브랜드 추천 및 인기 제품 안내 (2025 최신판)",
+              "url": "https://paparico.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%99%94%EC%9E%A5%ED%92%88-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%9D%B8%EA%B8%B0-%EC%A0%9C%ED%92%88-%EC%95%88%EB%82%B4-2025-%EC%B5%9C%EC%8B%A0%ED%8C%90",
+              "date": "2025-01-28",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "No.1 Olive Young Skincare Products! 올영 베스트오브 ...",
+              "url": "https://www.youtube.com/watch?v=vqP74GlTkpU",
+              "date": "2024-12-22",
+              "last_updated": "2025-07-17"
+            },
+            {
+              "title": "AI가 예측한 2025 스킨케어 키워드는? | 뷰티쁠 - Daum",
+              "url": "https://v.daum.net/v/75DBcTdzZ2",
+              "date": "2025-01-13",
+              "last_updated": "2025-01-22"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 688,
+                "end": 691,
+                "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+              },
+              {
+                "bracket": 2,
+                "start": 691,
+                "end": 694,
+                "url": "https://www.esteelauder.co.kr/products/26450/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%85%80%EB%9F%AC/skincare-best-sellers"
+              },
+              {
+                "bracket": 3,
+                "start": 694,
+                "end": 697,
+                "url": "https://paparico.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%99%94%EC%9E%A5%ED%92%88-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%9D%B8%EA%B8%B0-%EC%A0%9C%ED%92%88-%EC%95%88%EB%82%B4-2025-%EC%B5%9C%EC%8B%A0%ED%8C%90"
+              },
+              {
+                "bracket": 4,
+                "start": 697,
+                "end": 700,
+                "url": "https://www.youtube.com/watch?v=vqP74GlTkpU"
+              },
+              {
+                "bracket": 5,
+                "start": 700,
+                "end": 703,
+                "url": "https://v.daum.net/v/75DBcTdzZ2"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.26964125915726994,
+              0.22919507028367947,
+              0.19481580974112753,
+              0.1655934382799584,
+              0.14075442253796464
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 6,
+            "completion_tokens": 463,
+            "total_tokens": 469,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=5GogGXAyhHg"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vqP74GlTkpU"
+        },
+        {
+          "url": "https://www.esteelauder.co.kr/products/26450/%EB%B2%A0%EC%8A%A4%ED%8A%B8%EC%85%80%EB%9F%AC/skincare-best-sellers"
+        },
+        {
+          "url": "https://v.daum.net/v/75DBcTdzZ2"
+        },
+        {
+          "url": "https://www.allurekorea.com/2024/09/25/2024-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%98%A4%EB%B8%8C-%EB%B7%B0%ED%8B%B0%EC%9D%98-%EC%9C%84%EB%84%88-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4award-winner/"
+        },
+        {
+          "url": "https://boutique.chosun.com/site/data/html_dir/2024/09/30/2024093000250.html"
+        },
+        {
+          "url": "https://brunch.co.kr/@@2oh6/6"
+        },
+        {
+          "url": "https://paparico.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%ED%99%94%EC%9E%A5%ED%92%88-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%9D%B8%EA%B8%B0-%EC%A0%9C%ED%92%88-%EC%95%88%EB%82%B4-2025-%EC%B5%9C%EC%8B%A0%ED%8C%90"
+        },
+        {
+          "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 9
+      },
+      "query_id": 0,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:02:53.553130"
+    },
+    {
+      "query": "스킨케어 TOP 10",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 TOP 10",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 인기 있는 스킨케어 TOP 10 제품과 브랜드는 다음과 같습니다.\n\n1. **한국 스킨케어 세트 인기 TOP 3** (쿠팡 판매 기준)\n   - 1위: 루이비엘 인텐시브 화이트닝 모이스처 3종 세트 (159,000원)\n   - 2위: AHC 바이탈 골든 콜라겐 유스 토탈 스킨케어 5종 세트 (34,770원)\n   - 3위: AHC 리뉴에이지 토탈 4종 + 아이크림 20ml 기프트 세트 (41,050원)[1]\n\n2. **일본 인기 스킨케어 브랜드 TOP 3**\n   - 시세이도(Shiseido): 전통과 과학을 결합한 일본 대표 브랜드, 울티뮨 파워 인퓨징 콘센트레이트, 베네피앙스 주름 개선 크림 등 인기\n   - SK-II: 피테라 성분의 페이셜 트리트먼트 에센스(‘기적의 물’)가 유명하며, 피부 활력과 밝기 개선에 효과적\n   - 하다라보(Hada Labo): 보습과 피부 진정에 강점[2]\n\n3. **일본 드럭스토어 추천 제품**\n   - 스킨아쿠아 톤 업 UV 몽환블루: SPF50+/PA++++, 히알루론산, 비타민 C, CICA 함유로 촉촉하고 투명한 피부 표현\n   - 스킨아쿠아 히알루론 세럼 UV: 3종 히알루론산, 알코올 프리, 끈적임 없는 고보습 UV 세럼[3]\n\n4. **글로벌 TOP 10 스킨케어 브랜드** (2025년 기준)\n   - 에스티로더(Estée Lauder)\n   - 로레알(L'Oréal)\n   - 시세이도(Shiseido)\n   - 라로슈포제(La Roche-Posay): 민감성 피부용 온천수 성분, 피부 진정 및 재생 제품 유명\n   - 설화수(Sulwhasoo): 한국 전통 한방 성분과 현대 피부과학 결합, 고급 한방 세럼 인기\n   - 닥터자르트(Dr. Jart+): 피부 장벽 강화, 혁신적 마스크 제품\n   - 라네즈(Laneige)\n   - 세라비(CeraVe)[4]\n\n이 외에도 프랑스 파리 몽쥬 약국에서 인기 있는 뷰티 브랜드들이 있으나, 2025년 최신 스킨케어 TOP 10 리스트에는 위 브랜드와 제품들이 주로 언급되고 있습니다[5].\n\n요약하면, 2025년 스킨케어 TOP 10은 한국, 일본, 글로벌 브랜드를 아우르며, 특히 루이비엘, AHC, 시세이도, SK-II, 설화수, 닥터자르트 등이 대표적입니다. 제품별로는 미백, 보습, 자외선 차단, 안티에이징 기능이 강조되고 있습니다.",
+          "search_results": [
+            {
+              "title": "2025년 가장 리뷰좋은 스킨케어 세트 인기순위 TOP10 - YouTube",
+              "url": "https://www.youtube.com/watch?v=WyPkZntKF9g",
+              "date": "2025-05-06",
+              "last_updated": "2025-07-05"
+            },
+            {
+              "title": "필수 시도해야 할 일본 스킨케어 및 메이크업 브랜드 Top 10",
+              "url": "https://sendico.com/ko/blog/posts/top-10-must-try-japanese-skincare-and-makeup-brands",
+              "date": "2024-08-08",
+              "last_updated": "2025-08-07"
+            },
+            {
+              "title": "2025년 최신판 일본 드럭스토어 필수 구매 10선! - Japaholic Korea",
+              "url": "https://japaholic.kr/2025%EB%85%84-%EC%B5%9C%EC%8B%A0%ED%8C%90-%EC%9D%BC%EB%B3%B8-%EB%93%9C%EB%9F%AD%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%95%84%EC%88%98-%EA%B5%AC%EB%A7%A4-14%EC%84%A0/",
+              "date": "2025-06-11",
+              "last_updated": "2025-06-12"
+            },
+            {
+              "title": "Top 10 Skin Care Brands in the World to Know and Trust",
+              "url": "https://www.spocket.co/statistics/top-10-skin-care-brands-in-the-world",
+              "date": "2025-01-01",
+              "last_updated": "2025-05-24"
+            },
+            {
+              "title": "파리 몽쥬약국에서 꼭 사야되는 2025년 트렌디한 뷰티 스킨케어 ...",
+              "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020",
+              "date": "2025-01-03",
+              "last_updated": "2025-04-11"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 237,
+                "end": 240,
+                "url": "https://www.youtube.com/watch?v=WyPkZntKF9g"
+              },
+              {
+                "bracket": 2,
+                "start": 456,
+                "end": 459,
+                "url": "https://sendico.com/ko/blog/posts/top-10-must-try-japanese-skincare-and-makeup-brands"
+              },
+              {
+                "bracket": 3,
+                "start": 617,
+                "end": 620,
+                "url": "https://japaholic.kr/2025%EB%85%84-%EC%B5%9C%EC%8B%A0%ED%8C%90-%EC%9D%BC%EB%B3%B8-%EB%93%9C%EB%9F%AD%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%95%84%EC%88%98-%EA%B5%AC%EB%A7%A4-14%EC%84%A0/"
+              },
+              {
+                "bracket": 4,
+                "start": 920,
+                "end": 923,
+                "url": "https://www.spocket.co/statistics/top-10-skin-care-brands-in-the-world"
+              },
+              {
+                "bracket": 5,
+                "start": 1017,
+                "end": 1020,
+                "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.26964125915726994,
+              0.22919507028367947,
+              0.19481580974112753,
+              0.1655934382799584,
+              0.14075442253796464
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 728,
+            "total_tokens": 735,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 TOP 10",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 인기 있는 스킨케어 TOP 10 제품과 브랜드는 다음과 같습니다.\n\n1. **한국 스킨케어 세트 인기 TOP 10 (유튜브 기준)**  \n   - 1위: 루이비엘 인텐시브 화이트닝 모이스처 3종 세트 (159,000원)  \n   - 2위: AHC 바이탈 골든 콜라겐 유스 토탈 스킨케어 5종 세트 (34,770원)  \n   - 3위: AHC 리뉴에이지 토탈 4종 + 아이크림 기프트 세트 (41,050원)  \n   이 외에도 다양한 AHC 제품과 루이비엘 제품이 상위권에 포진해 있습니다[1].\n\n2. **일본 인기 스킨케어 브랜드 TOP 10**  \n   - 시세이도(Shiseido): 전통과 과학을 결합한 대표 브랜드, 울티뮨 파워 인퓨징 콘센트레이트, 베네피앙스 주름 개선 크림 등 인기  \n   - SK-II: 피테라 성분의 페이셜 트리트먼트 에센스(‘기적의 물’)가 유명  \n   - 하다라보(Hada Labo): 보습과 피부 진정에 강점  \n   이 외에도 일본 드럭스토어에서 인기 있는 스킨아쿠아 톤 업 UV 몽환블루, 히알루론 세럼 UV 등이 2025년 신제품으로 주목받고 있습니다[2][3].\n\n3. **글로벌 TOP 10 스킨케어 브랜드 (2025년 기준)**  \n   - 에스티로더(Estée Lauder)  \n   - 로레알(L'Oréal)  \n   - 시세이도(Shiseido)  \n   - 라로슈포제(La Roche-Posay): 민감성 피부용 제품과 자외선 차단제 강세  \n   - 설화수(Sulwhasoo): 한국 전통 한방 성분을 현대적으로 재해석한 럭셔리 브랜드  \n   - 닥터자르트(Dr. Jart+): 피부 장벽 강화와 혁신적 마스크 제품으로 유명  \n   - 라네즈(Laneige)  \n   - 세라비(CeraVe)  \n   이 브랜드들은 전 세계적으로 신뢰받으며 다양한 피부 타입과 문제에 대응하는 제품을 제공합니다[4].\n\n요약하면, 2025년 스킨케어 TOP 10은 한국 내에서는 루이비엘과 AHC 제품이 인기가 높고, 일본에서는 시세이도, SK-II, 하다라보가 대표적이며, 글로벌 시장에서는 에스티로더, 로레알, 시세이도, 라로슈포제, 설화수, 닥터자르트 등이 주요 브랜드로 꼽힙니다. 각 브랜드는 미백, 보습, 자외선 차단, 안티에이징 등 다양한 기능성 제품을 포함하고 있습니다.",
+          "search_results": [
+            {
+              "title": "2025년 가장 리뷰좋은 스킨케어 세트 인기순위 TOP10 - YouTube",
+              "url": "https://www.youtube.com/watch?v=WyPkZntKF9g",
+              "date": "2025-05-06",
+              "last_updated": "2025-07-05"
+            },
+            {
+              "title": "필수 시도해야 할 일본 스킨케어 및 메이크업 브랜드 Top 10 - Sendico",
+              "url": "https://sendico.com/ko/blog/posts/top-10-must-try-japanese-skincare-and-makeup-brands",
+              "date": "2024-08-08",
+              "last_updated": "2025-08-07"
+            },
+            {
+              "title": "2025년 최신판 일본 드럭스토어 필수 구매 10선! - Japaholic Korea",
+              "url": "https://japaholic.kr/2025%EB%85%84-%EC%B5%9C%EC%8B%A0%ED%8C%90-%EC%9D%BC%EB%B3%B8-%EB%93%9C%EB%9F%AD%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%95%84%EC%88%98-%EA%B5%AC%EB%A7%A4-14%EC%84%A0/",
+              "date": "2025-06-11",
+              "last_updated": "2025-06-12"
+            },
+            {
+              "title": "Top 10 Skin Care Brands in the World to Know and Trust - Spocket",
+              "url": "https://www.spocket.co/statistics/top-10-skin-care-brands-in-the-world",
+              "date": "2025-01-01",
+              "last_updated": "2025-05-24"
+            },
+            {
+              "title": "파리 몽쥬약국에서 꼭 사야되는 2025년 트렌디한 뷰티 스킨케어 ...",
+              "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020",
+              "date": "2025-01-03",
+              "last_updated": "2025-04-11"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 283,
+                "end": 286,
+                "url": "https://www.youtube.com/watch?v=WyPkZntKF9g"
+              },
+              {
+                "bracket": 2,
+                "start": 569,
+                "end": 572,
+                "url": "https://sendico.com/ko/blog/posts/top-10-must-try-japanese-skincare-and-makeup-brands"
+              },
+              {
+                "bracket": 3,
+                "start": 572,
+                "end": 575,
+                "url": "https://japaholic.kr/2025%EB%85%84-%EC%B5%9C%EC%8B%A0%ED%8C%90-%EC%9D%BC%EB%B3%B8-%EB%93%9C%EB%9F%AD%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%95%84%EC%88%98-%EA%B5%AC%EB%A7%A4-14%EC%84%A0/"
+              },
+              {
+                "bracket": 4,
+                "start": 939,
+                "end": 942,
+                "url": "https://www.spocket.co/statistics/top-10-skin-care-brands-in-the-world"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3138116345663516,
+              0.2667398893813988,
+              0.226728905974189,
+              0.19271957007806062,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 692,
+            "total_tokens": 699,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sendico.com/ko/blog/posts/top-10-must-try-japanese-skincare-and-makeup-brands"
+        },
+        {
+          "url": "https://www.spocket.co/statistics/top-10-skin-care-brands-in-the-world"
+        },
+        {
+          "url": "https://japaholic.kr/2025%EB%85%84-%EC%B5%9C%EC%8B%A0%ED%8C%90-%EC%9D%BC%EB%B3%B8-%EB%93%9C%EB%9F%AD%EC%8A%A4%ED%86%A0%EC%96%B4-%ED%95%84%EC%88%98-%EA%B5%AC%EB%A7%A4-14%EC%84%A0/"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WyPkZntKF9g"
+        },
+        {
+          "url": "https://www.obonparis.com/ko/magazine/best-cosmetics-and-skincare-to-buy-in-paris-2020"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 1,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:03:11.597174"
+    },
+    {
+      "query": "스킨케어 사용자 리뷰 총정리",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 사용자 리뷰 총정리",
+          "model": "sonar",
+          "answer_text": "최근 인기 스킨케어 제품들에 대한 사용자 리뷰를 종합하면, 대체로 **흡수력과 산뜻한 마무리감, 진정 효과, 수분 공급 능력**에 대한 긍정적인 평가가 많습니다. 특히 남성용 올인원 로션과 크림 제품은 끈적임 없이 산뜻하게 마무리되어 호불호가 적고, 피부 진정과 수분 유지에 효과적이라는 의견이 많습니다[1][4]. \n\n예를 들어, 스킨앤랩의 베리어덤 인텐시브 크림은 꾸덕한 질감에 알갱이가 있어 롤링하며 바르면 피부에 잘 흡수되고, 끈적임이 거의 없다는 점이 장점으로 꼽혔습니다[1]. 닥터 시크릿 제품은 피부 자극을 줄이고 즉각적인 진정 효과가 뛰어나며, 사용 후 피부가 촉촉해지고 유분감은 적당하다는 평가가 있습니다[2]. \n\n또한, 올리브영에서 인기 있는 토리든 다이브인 수딩 크림은 수분 폭탄과 진정, 쿨링 효과가 뛰어나 요철과 피지 문제 개선에 도움을 준다는 리뷰가 있습니다[4]. \n\n한편, 한국 화장품은 색상 선택 폭이 좁다는 불만도 일부 있으나, 제품의 품질과 피부 적응력 면에서는 긍정적인 반응이 많습니다[3].\n\n요약하면, 최근 스킨케어 사용자 리뷰는 다음과 같은 특징을 보입니다:\n\n- **흡수력과 산뜻한 마무리**: 끈적임 없이 피부에 빠르게 흡수되는 제품 선호[1][4].\n- **피부 진정 및 수분 공급**: 자극 없는 진정 효과와 충분한 보습력 강조[2][4].\n- **사용감 호불호 적음**: 남성용 올인원 제품 등은 사용감이 깔끔해 호평[1].\n- **특정 제품별 강점**: 닥터 시크릿 리파이닝 세럼, 스킨앤랩 크림, 토리든 수딩 크림 등 인기[1][2][4].\n- **색상 선택 제한 문제**: 일부 한국 화장품은 색상 다양성 부족 지적[3].\n\n이러한 리뷰들은 유튜브 영상과 블로그, 사용자 체험기를 통해 확인할 수 있으며, 제품별로 피부 타입과 개인 취향에 따라 차이가 있을 수 있습니다[1][2][3][4].",
+          "search_results": [
+            {
+              "title": "요즘 인기있는 스킨케어 제품들 과연 좋을까?🤔 🔥핫🔥한 ...",
+              "url": "https://www.youtube.com/watch?v=sqPd9emUxUY",
+              "date": "2024-11-22",
+              "last_updated": "2025-07-08"
+            },
+            {
+              "title": "'닥터 시크릿' 스킨케어로 파운데이션 필요 없는 매끈한 피부 비결 공개",
+              "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/",
+              "date": "2025-01-15",
+              "last_updated": "2025-04-30"
+            },
+            {
+              "title": "직접 써보니 한국 화장품 완전히 다르네요. 지금까지 구입한 ...",
+              "url": "https://www.youtube.com/watch?v=84WzIcstmnA",
+              "date": "2024-09-23",
+              "last_updated": "2025-08-08"
+            },
+            {
+              "title": "올리브영 스킨케어 고민 이걸로 종결...화장품에 1000만원 ... - YouTube",
+              "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM",
+              "date": "2024-09-01",
+              "last_updated": "2025-07-18"
+            },
+            {
+              "title": "[뷰티 브랜드 마케터가 하는 일] 사용자 리뷰 활용 마케팅 전략",
+              "url": "https://prime-career.tistory.com/entry/%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A7%88%EC%BC%80%ED%84%B0%EA%B0%80-%ED%95%98%EB%8A%94-%EC%9D%BC-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A6%AC%EB%B7%B0-%ED%99%9C%EC%9A%A9-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%A0%84%EB%9E%B5",
+              "date": "2025-03-27",
+              "last_updated": "2025-03-30"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 169,
+                "end": 172,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 4,
+                "start": 172,
+                "end": 175,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              },
+              {
+                "bracket": 1,
+                "start": 268,
+                "end": 271,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 2,
+                "start": 347,
+                "end": 350,
+                "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+              },
+              {
+                "bracket": 4,
+                "start": 439,
+                "end": 442,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              },
+              {
+                "bracket": 3,
+                "start": 516,
+                "end": 519,
+                "url": "https://www.youtube.com/watch?v=84WzIcstmnA"
+              },
+              {
+                "bracket": 1,
+                "start": 607,
+                "end": 610,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 4,
+                "start": 610,
+                "end": 613,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              },
+              {
+                "bracket": 2,
+                "start": 659,
+                "end": 662,
+                "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+              },
+              {
+                "bracket": 4,
+                "start": 662,
+                "end": 665,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              },
+              {
+                "bracket": 1,
+                "start": 710,
+                "end": 713,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 1,
+                "start": 771,
+                "end": 774,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 2,
+                "start": 774,
+                "end": 777,
+                "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+              },
+              {
+                "bracket": 4,
+                "start": 777,
+                "end": 780,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              },
+              {
+                "bracket": 3,
+                "start": 824,
+                "end": 827,
+                "url": "https://www.youtube.com/watch?v=84WzIcstmnA"
+              },
+              {
+                "bracket": 1,
+                "start": 910,
+                "end": 913,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 2,
+                "start": 913,
+                "end": 916,
+                "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+              },
+              {
+                "bracket": 3,
+                "start": 916,
+                "end": 919,
+                "url": "https://www.youtube.com/watch?v=84WzIcstmnA"
+              },
+              {
+                "bracket": 4,
+                "start": 919,
+                "end": 922,
+                "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+              }
+            ],
+            "order": [
+              1,
+              4,
+              1,
+              2,
+              4,
+              3,
+              1,
+              4,
+              2,
+              4,
+              1,
+              1,
+              2,
+              4,
+              3,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 6,
+              "4": 6,
+              "2": 4,
+              "3": 3
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.4009670853037196,
+              0.17337191913079103,
+              0.09580700748777395,
+              0.3298539880777154,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 597,
+            "total_tokens": 608,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 사용자 리뷰 총정리",
+          "model": "sonar",
+          "answer_text": "스킨케어 사용자 리뷰를 종합하면, 인기 제품들은 대체로 피부에 수분 공급과 진정 효과가 뛰어나며, 사용감과 마무리 텍스처가 산뜻한 제품이 호평받고 있습니다. 다만, 개인 피부 타입에 따라 끈적임이나 무거운 코팅감 등 호불호가 갈리는 경우도 있습니다.\n\n구체적으로,\n\n- **스킨앤랩 베리어덤 인텐시브 크림**은 처음 바를 때 쫀득하지만 흡수 후 끈적임이 거의 사라지고, 산뜻한 마무리감으로 남성 사용자에게도 만족도가 높습니다[1].\n\n- **닥터 시크릿 제품군**은 피부 진정과 촉촉함에 효과적이며, 특히 리파이닝 세럼 9가 자극받은 피부를 즉각 진정시켜 준다는 긍정적 평가가 있습니다. 다만 약간의 유분감이 느껴질 수 있습니다[2].\n\n- 일부 올리브영 인기 제품은 무난한 사용감을 보이나, 피부 타입에 따라 무겁거나 코팅된 느낌이 들 수 있어 지성 피부에는 부담이 될 수 있다는 의견도 있습니다[4].\n\n- 한국 화장품은 색상 선택 폭이 좁아 피부 톤에 맞는 제품 찾기가 어려운 경우도 있다는 리뷰가 있습니다[3].\n\n이처럼 스킨케어 제품은 개인 피부 상태와 선호하는 사용감에 따라 평가가 다르므로, 구매 전 자신의 피부 타입과 고민에 맞는 제품을 선택하는 것이 중요합니다.",
+          "search_results": [
+            {
+              "title": "요즘 인기있는 스킨케어 제품들 과연 좋을까?🤔 🔥핫🔥한 ...",
+              "url": "https://www.youtube.com/watch?v=sqPd9emUxUY",
+              "date": "2024-11-22",
+              "last_updated": "2025-07-08"
+            },
+            {
+              "title": "'닥터 시크릿' 스킨케어로 파운데이션 필요 없는 매끈한 피부 ...",
+              "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/",
+              "date": "2025-01-15",
+              "last_updated": "2025-04-30"
+            },
+            {
+              "title": "직접 써보니 한국 화장품 완전히 다르네요. 지금까지 구입한 ...",
+              "url": "https://www.youtube.com/watch?v=84WzIcstmnA",
+              "date": "2024-09-23",
+              "last_updated": "2025-08-08"
+            },
+            {
+              "title": "이건 다시는 안살듯,,,😱 올리브영 인기 스킨케어 8개🔥진",
+              "url": "https://www.youtube.com/watch?v=96Swd1ZxSWk",
+              "date": null,
+              "last_updated": "2024-08-15"
+            },
+            {
+              "title": "나만 알고싶은 에스테틱 전용 화장품 | 한번 쓰면 재구매율 ...",
+              "url": "https://www.youtube.com/watch?v=hF2azr5RZTw",
+              "date": "2024-07-07",
+              "last_updated": "2025-07-22"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 237,
+                "end": 240,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              },
+              {
+                "bracket": 2,
+                "start": 351,
+                "end": 354,
+                "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+              },
+              {
+                "bracket": 4,
+                "start": 446,
+                "end": 449,
+                "url": "https://www.youtube.com/watch?v=96Swd1ZxSWk"
+              },
+              {
+                "bracket": 3,
+                "start": 510,
+                "end": 513,
+                "url": "https://www.youtube.com/watch?v=84WzIcstmnA"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "4": 1,
+              "3": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3138116345663515,
+              0.2667398893813988,
+              0.1927195700780606,
+              0.22672890597418896,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 373,
+            "total_tokens": 384,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=96Swd1ZxSWk"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hF2azr5RZTw"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=84WzIcstmnA"
+        },
+        {
+          "url": "https://www.pheurontay.com/%EB%8B%A5%ED%84%B0-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4%EB%A1%9C-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%95%84%EC%9A%94-%EC%97%86%EB%8A%94-%EB%B9%84%EA%B2%B0/"
+        },
+        {
+          "url": "https://prime-career.tistory.com/entry/%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A7%88%EC%BC%80%ED%84%B0%EA%B0%80-%ED%95%98%EB%8A%94-%EC%9D%BC-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A6%AC%EB%B7%B0-%ED%99%9C%EC%9A%A9-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%A0%84%EB%9E%B5"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1_l-vV8tCCM"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 7
+      },
+      "query_id": 2,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:03:26.789072"
+    },
+    {
+      "query": "스킨케어 색상별 특징/추천",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 색상별 특징/추천",
+          "model": "sonar",
+          "answer_text": "스킨케어 및 파운데이션 색상별 특징과 추천은 주로 **피부 톤(쿨톤, 웜톤, 뉴트럴톤)**에 따라 나뉘며, 각 톤에 맞는 색상을 선택하는 것이 중요합니다.\n\n- **쿨톤 피부**(핑크빛, 붉은기 도는 피부)에는 핑크 베이스의 파운데이션이 어울리며, 얼굴을 밝고 화사하게 만들어줍니다. 예를 들어, 에스티로더 더블웨어 쿨바닐라, 맥 스튜디오 픽스 플루이드 NW13, 디올 포에버 스킨 글로우 0N 등이 추천됩니다[2].\n\n- **웜톤 피부**(노란기 도는 피부)는 노란 베이스의 파운데이션이 잘 맞으며, 골드 액세서리와 어울리는 경우가 많습니다. 밝은 옐로 베이지 컬러나 노란 주황 컬러가 포함된 제품이 적합합니다[1][2].\n\n- **뉴트럴톤 피부**는 쿨톤과 웜톤의 중간으로, 두 가지 색상이 모두 어울릴 수 있으나, 자연스러운 베이지 톤이 무난합니다[2][4].\n\n색상별 특징을 좀 더 구체적으로 보면,\n\n- **옐로우 베이스**: 피부가 밝고 노란 기가 도는 경우에 적합하며, 붉은기가 강한 피부에는 어울리지 않을 수 있습니다[1].\n\n- **핑크 베이스**: 붉은기가 있는 쿨톤 피부에 자연스러운 발색과 화사함을 줍니다[2].\n\n- **오렌지/주황빛**: 어두운 피부나 겨울 쿨톤 중 어두운 톤에 적합한 경우가 있습니다[1][4].\n\n피부 톤을 확인하는 간단한 방법으로는 손목 혈관 색(푸른색=쿨톤, 초록색=웜톤), 흰색과 아이보리 옷 입기, 골드와 실버 주얼리 착용 테스트가 있습니다[2].\n\n요약하면, 스킨케어 및 파운데이션 색상 선택 시 자신의 **퍼스널 컬러(쿨, 웜, 뉴트럴)**를 파악하고, 이에 맞는 핑크, 옐로우, 베이지, 오렌지 계열 중에서 선택하는 것이 가장 중요합니다[1][2][4].",
+          "search_results": [
+            {
+              "title": "[컬러 선택 가이드] 랑콤 뗑 이돌 파운데이션 퍼스널컬러 계절별 분류",
+              "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk",
+              "date": "2019-06-20",
+              "last_updated": "2025-05-24"
+            },
+            {
+              "title": "피부 톤 별 파운데이션 추천 & 비교",
+              "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90",
+              "date": "2025-03-25",
+              "last_updated": "2025-03-27"
+            },
+            {
+              "title": "[PDF] 피부유형과 결점에 따른 메이크업색채표현 모반을 중심으로 - -",
+              "url": "https://www.e-ajbc.org/upload/pdf/113.pdf",
+              "date": null,
+              "last_updated": "2025-04-20"
+            },
+            {
+              "title": "헤라 실키스테이 파운데이션 전색상 얼굴발색 | 도구 별 바르는 모습",
+              "url": "https://www.youtube.com/watch?v=5AApEbznioQ",
+              "date": "2022-05-16",
+              "last_updated": "2025-07-06"
+            },
+            {
+              "title": "화장품 - 나무위키",
+              "url": "https://namu.wiki/w/%ED%99%94%EC%9E%A5%ED%92%88",
+              "date": "2025-08-11",
+              "last_updated": "2024-12-12"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 2,
+                "start": 229,
+                "end": 232,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 1,
+                "start": 342,
+                "end": 345,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 2,
+                "start": 345,
+                "end": 348,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 2,
+                "start": 421,
+                "end": 424,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 4,
+                "start": 424,
+                "end": 427,
+                "url": "https://www.youtube.com/watch?v=5AApEbznioQ"
+              },
+              {
+                "bracket": 1,
+                "start": 521,
+                "end": 524,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 2,
+                "start": 574,
+                "end": 577,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 1,
+                "start": 630,
+                "end": 633,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 4,
+                "start": 633,
+                "end": 636,
+                "url": "https://www.youtube.com/watch?v=5AApEbznioQ"
+              },
+              {
+                "bracket": 2,
+                "start": 723,
+                "end": 726,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 1,
+                "start": 836,
+                "end": 839,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 2,
+                "start": 839,
+                "end": 842,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 4,
+                "start": 842,
+                "end": 845,
+                "url": "https://www.youtube.com/watch?v=5AApEbznioQ"
+              }
+            ],
+            "order": [
+              2,
+              1,
+              2,
+              2,
+              4,
+              1,
+              2,
+              1,
+              4,
+              2,
+              1,
+              2,
+              4
+            ],
+            "per_source_count": {
+              "2": 6,
+              "1": 4,
+              "4": 3
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.30903790068060677,
+              0.5311262923636438,
+              0.0,
+              0.1598358069557494,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 570,
+            "total_tokens": 581,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 색상별 특징/추천",
+          "model": "sonar",
+          "answer_text": "스킨케어 및 파운데이션 색상별 특징과 추천은 주로 **피부톤(쿨톤, 웜톤, 뉴트럴톤)**에 따라 달라집니다. \n\n- **쿨톤 피부**는 핑크빛이 도는 파운데이션이 어울리며, 붉은 기를 자연스럽게 살려 얼굴을 밝고 화사하게 만들어줍니다. 예로 에스티로더 더블웨어 쿨바닐라, 맥 스튜디오 픽스 플루이드 NW13, 디올 포에버 스킨 글로우 0N 등이 있습니다[2].\n- **웜톤 피부**는 노란기 또는 골드 베이스의 파운데이션이 잘 맞으며, 골드 액세서리가 어울리는 피부입니다. 밝은 옐로 베이지나 노란 주황색 계열이 추천됩니다[1][2].\n- **뉴트럴톤 피부**는 쿨톤과 웜톤의 중간으로, 두 가지 색상이 모두 어울릴 수 있습니다[2].\n\n파운데이션 색상 선택 시에는 손목 혈관 색(푸른색=쿨톤, 초록색=웜톤), 흰색과 아이보리 옷 테스트, 골드와 실버 주얼리 테스트를 통해 자신의 피부톤을 확인하는 것이 중요합니다[2].\n\n색상별 특징을 좀 더 구체적으로 보면:\n\n| 색상 계열       | 특징 및 추천 피부톤                          |\n|----------------|------------------------------------------|\n| 핑크 베이스    | 쿨톤 피부에 적합, 붉은 기를 살려 화사함        |\n| 노란 베이스    | 웜톤 피부에 적합, 자연스러운 따뜻함 연출        |\n| 오렌지/주황 베이스 | 어두운 피부나 겨울 쿨톤에 어울리는 경우도 있음  |\n| 뉴트럴 베이지  | 중간 톤 피부에 무난하게 어울림                  |\n\n또한, 파운데이션 제형에 따라 색상 선택이 달라질 수 있는데, 매트 제형은 피부톤과 일치하거나 반 톤 낮은 색상을 추천하는 경향이 있습니다[5].\n\n요약하면, **피부톤에 맞는 베이스 컬러(핑크, 노랑, 뉴트럴)를 파악한 후, 자신의 피부 밝기와 제형 특성에 맞춰 색상을 선택하는 것이 가장 중요**합니다[1][2][5].",
+          "search_results": [
+            {
+              "title": "[컬러 선택 가이드] 랑콤 뗑 이돌 파운데이션 퍼스널 ...",
+              "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk",
+              "date": "2019-06-20",
+              "last_updated": "2025-05-24"
+            },
+            {
+              "title": "피부 톤 별 파운데이션 추천 & 비교",
+              "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90",
+              "date": "2025-03-25",
+              "last_updated": "2025-03-27"
+            },
+            {
+              "title": "피부유형과 결점에 따른 메이크업색채표현 모반을 중심으로 - -",
+              "url": "https://www.e-ajbc.org/upload/pdf/113.pdf",
+              "date": null,
+              "last_updated": "2025-04-20"
+            },
+            {
+              "title": "헤라 실키스테이 파운데이션 전색상 얼굴발색",
+              "url": "https://www.youtube.com/watch?v=5AApEbznioQ",
+              "date": "2022-05-17",
+              "last_updated": "2025-07-06"
+            },
+            {
+              "title": "내 피부에 맞는 파운데이션 컬러를 도저히 모르겠다고?",
+              "url": "https://www.harpersbazaar.co.kr/article/1860208",
+              "date": "2024-01-23",
+              "last_updated": "2025-08-19"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 2,
+                "start": 197,
+                "end": 200,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 1,
+                "start": 292,
+                "end": 295,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 2,
+                "start": 295,
+                "end": 298,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 2,
+                "start": 351,
+                "end": 354,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 2,
+                "start": 455,
+                "end": 458,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 5,
+                "start": 868,
+                "end": 871,
+                "url": "https://www.harpersbazaar.co.kr/article/1860208"
+              },
+              {
+                "bracket": 1,
+                "start": 961,
+                "end": 964,
+                "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+              },
+              {
+                "bracket": 2,
+                "start": 964,
+                "end": 967,
+                "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+              },
+              {
+                "bracket": 5,
+                "start": 967,
+                "end": 970,
+                "url": "https://www.harpersbazaar.co.kr/article/1860208"
+              }
+            ],
+            "order": [
+              2,
+              1,
+              2,
+              2,
+              2,
+              5,
+              1,
+              2,
+              5
+            ],
+            "per_source_count": {
+              "2": 5,
+              "1": 2,
+              "5": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.23955815586166432,
+              0.6206295784835877,
+              0.0,
+              0.0,
+              0.1398122656547481
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 576,
+            "total_tokens": 587,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.harpersbazaar.co.kr/article/1860208"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=feIU2ZCcSNk"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5AApEbznioQ"
+        },
+        {
+          "url": "https://beauty365lab.tistory.com/entry/%ED%94%BC%EB%B6%80-%ED%86%A4-%EB%B3%84-%ED%8C%8C%EC%9A%B4%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%B6%94%EC%B2%9C-%EB%B9%84%EA%B5%90"
+        },
+        {
+          "url": "https://www.e-ajbc.org/upload/pdf/113.pdf"
+        },
+        {
+          "url": "https://namu.wiki/w/%ED%99%94%EC%9E%A5%ED%92%88"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 6
+      },
+      "query_id": 3,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:03:44.399533"
+    },
+    {
+      "query": "스킨케어 기능 비교표",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 기능 비교표",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품의 기능별 비교표는 일반적으로 다음과 같이 구성할 수 있습니다. 주요 스킨케어 제품군별로 기능과 특징을 정리하면 다음과 같습니다.\n\n| 제품 종류       | 주요 기능 및 특징                                      | 사용 목적 및 효과                          |\n|----------------|----------------------------------------------------|---------------------------------------|\n| 화장수 (토너)   | 피부결 정돈, 각질 제거, 진정                          | 세안 후 피부 pH 조절, 피부결 개선          |\n| 에센스/세럼/앰플 | 고농축 유효 성분 함유, 피부 고민별 맞춤 케어 (탄력, 미백, 진정 등) | 피부 문제 집중 개선, 고기능성 집중 케어     |\n| 수분 크림       | 깊은 보습, 수분 공급                                 | 피부 건조 방지, 촉촉함 유지               |\n| 밀크/로션       | 가벼운 보습, 산뜻한 사용감                            | 가볍고 산뜻한 보습, 피부 결 보완           |\n| 영양(유분) 크림 | 영양 공급, 피부 장벽 강화                             | 피부 보호, 영양 보충, 건조함 완화          |\n| 선크림         | 자외선 차단                                         | 자외선으로부터 피부 보호                   |\n\n- 화장수는 세안 후 피부결을 정돈하고 각질을 케어하는 역할을 하며, 77% 이상의 사용률로 가장 많이 사용되는 제품군입니다[1].\n- 에센스, 세럼, 앰플은 고농축 유효 성분으로 피부 고민(탄력, 미백, 진정 등)을 집중적으로 케어하며, 70.3%의 사용률을 보입니다[1][2].\n- 수분 크림과 밀크/로션은 각각 깊은 보습과 가벼운 보습을 제공하며, 피부 타입과 원하는 보습감에 따라 선택합니다[1][2][4].\n- 선크림은 자외선 차단을 위해 필수적으로 사용됩니다[2].\n\n이 외에도 피부 타입별로 적합한 제품이 다르며, 제품별로 텍스처, 흡수력, 기능성 성분 등이 차이가 있습니다. 예를 들어, 나이아신아마이드 세럼은 트러블 케어에 효과적이고, 레티놀 오일은 주름 개선에 도움을 줍니다[3].\n\n이 표는 소비자 조사와 전문가 조언을 바탕으로 한 일반적인 기능 비교이며, 구체적인 제품별 상세 비교는 브랜드별 리뷰나 전문 평가 자료를 참고하는 것이 좋습니다.",
+          "search_results": [
+            {
+              "title": "[소비자 조사보고서(3) - 스킨케어] 사용하는 스킨케어 제품 종류는?",
+              "url": "https://cosinkorea.com/news/article.html?no=47965",
+              "date": "2023-03-23",
+              "last_updated": "2024-12-13"
+            },
+            {
+              "title": "스킨케어 개발자가 알려주는 피부 관리 팁",
+              "url": "https://blog.wiselycompany.com/skincare-faq",
+              "date": "2022-11-17",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "요즘 인기있는 스킨케어 제품들 과연 좋을까? 핫 한 제품들 제가 먼저 ...",
+              "url": "https://www.youtube.com/watch?v=sqPd9emUxUY",
+              "date": "2024-10-27",
+              "last_updated": "2025-07-08"
+            },
+            {
+              "title": "(*Eng) 로션 1위는? 25종 비교 추천, 진정, 장벽, 여드름, 민감 피부 ...",
+              "url": "https://www.youtube.com/watch?v=1mTI3wwNih0",
+              "date": "2023-01-14",
+              "last_updated": "2025-08-15"
+            },
+            {
+              "title": "피부 측정 기기 4종 비교 - 기능, 가격 등 2024년 최신 정보",
+              "url": "https://www.perfectcorp.com/ko/business/blog/ai-skincare/skin-scanner-features-prices-size",
+              "date": "2023-10-16",
+              "last_updated": "2025-07-01"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 928,
+                "end": 931,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 1,
+                "start": 1009,
+                "end": 1012,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 2,
+                "start": 1012,
+                "end": 1015,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 1,
+                "start": 1081,
+                "end": 1084,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 2,
+                "start": 1084,
+                "end": 1087,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 4,
+                "start": 1087,
+                "end": 1090,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 2,
+                "start": 1121,
+                "end": 1124,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 3,
+                "start": 1246,
+                "end": 1249,
+                "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              2,
+              1,
+              2,
+              4,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 3,
+              "4": 1,
+              "3": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.508060393330061,
+              0.334357658856348,
+              0.0660975078637559,
+              0.09148443994983517,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 629,
+            "total_tokens": 636,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 기능 비교표",
+          "model": "sonar",
+          "answer_text": "스킨케어 기능 비교표는 주로 주요 성분과 그에 따른 피부 개선 효과, 제품 유형별 기능, 그리고 피부 타입별 추천 제품으로 구성됩니다.\n\n**주요 스킨케어 성분과 기능 비교:**\n\n| 성분         | 주요 기능                          | 효과 및 특징                                  |\n|--------------|----------------------------------|----------------------------------------------|\n| 레티노이드   | 피부 세포 재생 촉진, 주름 개선   | 잔주름, 기미 감소, 피부 탄력 최대 30% 향상 가능[1] |\n| 펩타이드     | 콜라겐 생성 촉진, 노화 방지      | 주름 깊이 감소, 피부 광채 개선, 12주 꾸준한 사용 권장[1] |\n| 히알루론산   | 강력한 수분 공급 및 보습          | 1,000배 수분 보유, 피부 탄력 및 장벽 강화[1] |\n\n**제품 유형별 기능 및 사용법:**\n\n| 제품 유형    | 기능 및 특징                      | 사용 팁 및 권장 피부 타입                      |\n|--------------|---------------------------------|----------------------------------------------|\n| 토너         | 피부결 정돈, 각질 케어            | 클렌징 후 닦토법(화장솜 사용)으로 사용[2]    |\n| 세럼/에센스  | 고농축 유효 성분, 피부 고민 해결 | 주름 개선, 미백, 탄력 등 맞춤형 선택 가능[2][3] |\n| 로션         | 산뜻한 보습                      | 가볍고 산뜻한 보습 원할 때 적합[2][4]         |\n| 크림         | 깊은 보습 및 영양 공급            | 건조하거나 민감한 피부에 적합[2][3]           |\n| 선크림       | 자외선 차단                      | 외출 전 필수, 피부 보호 기능[2]                |\n\n**피부 타입별 추천 제품 특징:**\n\n| 피부 타입    | 특징                             | 추천 제품 및 기능                             |\n|--------------|---------------------------------|----------------------------------------------|\n| 건성 피부    | 속건조, 겉건조, 색소침착, 잡티  | 깊은 보습 크림, 진정 및 미백 기능 제품[4]    |\n| 지성 피부    | 유분 많음, 여드름 발생 가능      | 산뜻한 로션, 여드름 케어 제품[4]             |\n| 복합성 피부  | T존 유분, 볼 건조, 탄력 저하    | 균형 잡힌 보습 제품, 탄력 개선 세럼[4]       |\n| 수부지 피부  | 수분 부족 지성, 여드름 고민      | 수분 공급 세럼, 진정 로션[4]                  |\n\n**사용 시 주의사항:**\n\n- 제품은 최대 2종류까지 동시에 사용하는 것이 피부 흡수에 효과적이며, 과도한 제품 사용은 오히려 피부에 부담을 줄 수 있음[2].\n- 스킨케어 루틴은 클렌징 → 토너 → 세럼/에센스 → 로션/크림 → 선크림 순으로 진행하는 것이 일반적임[2].\n\n이 비교표는 스킨케어 제품 선택 시 성분과 기능, 피부 타입에 따른 맞춤형 선택에 도움을 줍니다. 특히 레티노이드, 펩타이드",
+          "search_results": [
+            {
+              "title": "최고의 고성능 스킨케어 제품 비교를 통해 빛나는 피부를 선사하세요",
+              "url": "https://www.topbeautyprovider.com/ko/blog/unlocking-radiance-comparison-of-top-skincare-products/",
+              "date": "2025-06-10",
+              "last_updated": "2025-06-20"
+            },
+            {
+              "title": "스킨케어 개발자가 알려주는 피부 관리 팁",
+              "url": "https://blog.wiselycompany.com/skincare-faq",
+              "date": "2022-11-17",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "[소비자 조사보고서(3) - 스킨케어] 사용하는 스킨케어 제품 ...",
+              "url": "https://cosinkorea.com/news/article.html?no=47965",
+              "date": "2023-03-23",
+              "last_updated": "2024-12-13"
+            },
+            {
+              "title": "(*Eng) 로션 1위는? 🥇25종 비교 추천, 진정, 장벽, 여드름 ...",
+              "url": "https://www.youtube.com/watch?v=1mTI3wwNih0",
+              "date": "2023-01-14",
+              "last_updated": "2025-08-15"
+            },
+            {
+              "title": "요즘 인기있는 스킨케어 제품들 과연 좋을까?🤔 🔥핫🔥한 ...",
+              "url": "https://www.youtube.com/watch?v=sqPd9emUxUY",
+              "date": "2024-11-22",
+              "last_updated": "2025-07-08"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 356,
+                "end": 359,
+                "url": "https://www.topbeautyprovider.com/ko/blog/unlocking-radiance-comparison-of-top-skincare-products/"
+              },
+              {
+                "bracket": 1,
+                "start": 432,
+                "end": 435,
+                "url": "https://www.topbeautyprovider.com/ko/blog/unlocking-radiance-comparison-of-top-skincare-products/"
+              },
+              {
+                "bracket": 1,
+                "start": 503,
+                "end": 506,
+                "url": "https://www.topbeautyprovider.com/ko/blog/unlocking-radiance-comparison-of-top-skincare-products/"
+              },
+              {
+                "bracket": 2,
+                "start": 777,
+                "end": 780,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 2,
+                "start": 845,
+                "end": 848,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 3,
+                "start": 848,
+                "end": 851,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 2,
+                "start": 917,
+                "end": 920,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 4,
+                "start": 920,
+                "end": 923,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 2,
+                "start": 992,
+                "end": 995,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 3,
+                "start": 995,
+                "end": 998,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 2,
+                "start": 1072,
+                "end": 1075,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 4,
+                "start": 1359,
+                "end": 1362,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 4,
+                "start": 1422,
+                "end": 1425,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 4,
+                "start": 1497,
+                "end": 1500,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 4,
+                "start": 1560,
+                "end": 1563,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 2,
+                "start": 1670,
+                "end": 1673,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              },
+              {
+                "bracket": 2,
+                "start": 1734,
+                "end": 1737,
+                "url": "https://blog.wiselycompany.com/skincare-faq"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              1,
+              2,
+              2,
+              3,
+              2,
+              4,
+              2,
+              3,
+              2,
+              4,
+              4,
+              4,
+              4,
+              2,
+              2
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 7,
+              "3": 2,
+              "4": 5
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.411869493700549,
+              0.3433047906230502,
+              0.10812230779776442,
+              0.1367034078786364,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 800,
+            "total_tokens": 807,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=sqPd9emUxUY"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+        },
+        {
+          "url": "https://www.perfectcorp.com/ko/business/blog/ai-skincare/skin-scanner-features-prices-size"
+        },
+        {
+          "url": "https://www.topbeautyprovider.com/ko/blog/unlocking-radiance-comparison-of-top-skincare-products/"
+        },
+        {
+          "url": "https://cosinkorea.com/news/article.html?no=47965"
+        },
+        {
+          "url": "https://blog.wiselycompany.com/skincare-faq"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 6
+      },
+      "query_id": 4,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:04:02.411997"
+    },
+    {
+      "query": "스킨케어 사이즈/규격 가이드",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 사이즈/규격 가이드",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품의 사이즈나 규격은 브랜드와 제품 종류에 따라 다양하지만, 일반적으로 토너, 로션, 에센스, 크림, 아이크림 등 주요 제품별로 용량이 정해져 있습니다. 예를 들어, 애터미 스킨케어 제품의 경우 토너와 로션은 약 135~150ml, 에센스는 35~50ml, 아이크림은 30~40ml, 크림류는 50ml 내외가 일반적인 규격으로 사용됩니다[2].\n\n스킨케어 사이즈 가이드는 보통 제품 용량(ml 단위)과 함께 사용 목적에 맞는 적정 사용량을 안내하는 경우가 많으며, 개인 맞춤형 스킨케어 시장에서는 피부 타입, 민감도, 환경 조건 등을 고려해 맞춤형 제품 구성이 이루어지기도 합니다[3]. 따라서 스킨케어 사이즈 가이드를 만들 때는 제품별 표준 용량과 함께 사용자의 피부 상태 및 사용 빈도에 따른 적정 사용량을 포함하는 것이 좋습니다.\n\n요약하면, 스킨케어 제품의 일반적인 사이즈/규격 가이드는 다음과 같습니다:\n\n- 토너/스킨로션: 125ml ~ 150ml  \n- 에센스: 35ml ~ 50ml  \n- 아이크림: 30ml ~ 40ml  \n- 크림류(모이스처, 영양크림 등): 50ml 내외  \n- 비비크림 등 색조 제품: 40ml 내외  \n\n이 외에도 개인 맞춤형 제품은 피부 상태와 환경에 따라 다르게 구성될 수 있습니다[2][3].",
+          "search_results": [
+            {
+              "title": "화인 주얼리 사이즈 가이드 - CHANEL 샤넬",
+              "url": "https://www.chanel.com/kr/fine-jewelry/size-guide/",
+              "date": "2023-08-11",
+              "last_updated": "2025-06-23"
+            },
+            {
+              "title": "스킨케어 시스템 더 페임 | 브랜드 스토리 | 제품철학 - Global Atomy",
+              "url": "https://global.atomy.com/menu.es?mid=a10202020000",
+              "date": "2024-12-11",
+              "last_updated": "2024-12-18"
+            },
+            {
+              "title": "美, 개인 맞춤형 제품 시장에 주목하다 - 대한화장품협회",
+              "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D",
+              "date": "2020-06-17",
+              "last_updated": "2025-07-19"
+            },
+            {
+              "title": "여름에도 자극 제로 매끈한 피부 결 만드는 각질 케어 가이드",
+              "url": "https://www.signaturemg.co.kr/news_view.php?idx=3025&cate=&cate_sub=",
+              "date": "2024-06-25",
+              "last_updated": "2025-01-22"
+            },
+            {
+              "title": "알려주기엔 아까운 기초 스킨케어 노하우 | 이거 말해주면 화장품 회사 ...",
+              "url": "https://lilys.ai/notes/712958",
+              "date": null,
+              "last_updated": null
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 2,
+                "start": 194,
+                "end": 197,
+                "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+              },
+              {
+                "bracket": 3,
+                "start": 330,
+                "end": 333,
+                "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D"
+              },
+              {
+                "bracket": 2,
+                "start": 635,
+                "end": 638,
+                "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+              },
+              {
+                "bracket": 3,
+                "start": 638,
+                "end": 641,
+                "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D"
+              }
+            ],
+            "order": [
+              2,
+              3,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "2": 2,
+              "3": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.0,
+              0.5405405405405406,
+              0.45945945945945943,
+              0.0,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 378,
+            "total_tokens": 389,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 사이즈/규격 가이드",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품의 **사이즈/규격 가이드는 제품 종류별로 용량(ml) 단위로 표기**되는 것이 일반적이며, 대표적인 예로 애터미 스킨케어 제품군은 토너, 아이크림, 에센스, 로션, 크림 등 각 제품별로 30~150ml 사이의 다양한 용량으로 구성되어 있습니다[2]. \n\n예를 들어, 애터미 스킨케어 시스템 더페임 제품군의 용량은 다음과 같습니다:\n- 토너 150ml\n- 아이크림 40ml\n- 에센스 50ml\n- 로션 135ml\n- 영양크림 50ml\n- 비비크림 40ml[2]\n\n이처럼 스킨케어 제품은 보통 **ml 단위로 용량이 표기**되며, 제품별로 적정 사용량과 사용 기간에 맞춰 다양한 크기로 출시됩니다. \n\n또한, 맞춤형 스킨케어 시장에서는 개인 피부 상태와 니즈에 따라 제품 구성이 달라지기도 하며, 이에 따라 제품 용량과 규격도 다양하게 조정될 수 있습니다[3]. \n\n스킨케어 사이즈 가이드 작성 시 참고할 점:\n- 제품별 용량(ml) 표기\n- 사용 목적과 피부 타입에 따른 적정 용량 권장\n- 맞춤형 제품의 경우 개인별 맞춤 구성이 반영될 수 있음\n- 일반적으로 스킨케어 제품은 토너, 에센스, 로션, 크림, 아이크림 등으로 구분되며 각기 다른 용량 규격을 가짐\n\n주얼리나 의류와 달리 스킨케어는 손가락 둘레나 신체 치수 측정 방식이 아닌, **용량과 사용량 기준으로 사이즈를 구분**하는 점이 특징입니다.\n\n요약하면, 스킨케어 제품의 사이즈/규격 가이드는 **제품별 용량(ml) 단위로 표기하며, 제품 종류에 따라 30ml에서 150ml 이상까지 다양하게 구성**되는 것이 일반적입니다[2][3].",
+          "search_results": [
+            {
+              "title": "화인 주얼리 사이즈 가이드 - CHANEL 샤넬",
+              "url": "https://www.chanel.com/kr/fine-jewelry/size-guide/",
+              "date": "2023-08-11",
+              "last_updated": "2025-06-23"
+            },
+            {
+              "title": "스킨케어 시스템 더 페임 | 브랜드 스토리 | 제품철학 - Global Atomy",
+              "url": "https://global.atomy.com/menu.es?mid=a10202020000",
+              "date": "2024-12-11",
+              "last_updated": "2024-12-18"
+            },
+            {
+              "title": "美, 개인 맞춤형 제품 시장에 주목하다",
+              "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D",
+              "date": "2020-06-17",
+              "last_updated": "2025-07-19"
+            },
+            {
+              "title": "여름에도 자극 제로 매끈한 피부 결 만드는 각질 케어 가이드",
+              "url": "https://www.signaturemg.co.kr/news_view.php?idx=3025&cate=&cate_sub=",
+              "date": "2024-06-25",
+              "last_updated": "2025-01-22"
+            },
+            {
+              "title": "알려주기엔 아까운 기초 스킨케어 노하우 👏🏻 | 이거 말해주면 ...",
+              "url": "https://lilys.ai/notes/712958",
+              "date": null,
+              "last_updated": null
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 2,
+                "start": 143,
+                "end": 146,
+                "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+              },
+              {
+                "bracket": 2,
+                "start": 261,
+                "end": 264,
+                "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+              },
+              {
+                "bracket": 3,
+                "start": 428,
+                "end": 431,
+                "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D"
+              },
+              {
+                "bracket": 2,
+                "start": 782,
+                "end": 785,
+                "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+              },
+              {
+                "bracket": 3,
+                "start": 785,
+                "end": 788,
+                "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D"
+              }
+            ],
+            "order": [
+              2,
+              2,
+              3,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "2": 3,
+              "3": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.0,
+              0.6644297677209079,
+              0.3355702322790921,
+              0.0,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 11,
+            "completion_tokens": 487,
+            "total_tokens": 498,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://lilys.ai/notes/712958"
+        },
+        {
+          "url": "https://kcia.or.kr/home/industry/industry_01.php?type=view&no=12889&ss=page%3D2%26skind%3D%26sword%3D%26ob%3D"
+        },
+        {
+          "url": "https://www.chanel.com/kr/fine-jewelry/size-guide/"
+        },
+        {
+          "url": "https://www.signaturemg.co.kr/news_view.php?idx=3025&cate=&cate_sub="
+        },
+        {
+          "url": "https://global.atomy.com/menu.es?mid=a10202020000"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 5,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:04:14.561210"
+    },
+    {
+      "query": "스킨케어 vs 경쟁 제품 비교",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 vs 경쟁 제품 비교",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품과 경쟁 제품을 비교할 때는 주로 **성분, 제형, 가격, 피부 타입 적합성, 사용감, 보습력, 자극 여부** 등을 기준으로 평가합니다.\n\n- **성분과 보습력**: 일본 스킨케어 제품은 히알루론산, 세라마이드, 콜라겐 등 보습 성분이 균형 있게 배합되어 건조한 피부에 효과적이며, 무향·무색소·알코올 프리로 민감한 피부에도 적합한 제품이 많습니다[1]. 경쟁 제품 중에는 프로폴리스, 로얄젤리, 꿀 추출물 등 자연 유래 성분을 강조하는 제품도 있습니다[2].\n\n- **제형과 사용감**: 예를 들어 SK2는 물 같은 제형으로 가볍고, 코사렉스는 쫀쫀한 제형으로 기초 단계에서 많이 바르기 좋다는 평가가 있습니다[2]. 일본 제품은 젤 타입 클렌징, 수분 베이스 필링 젤, 사케 성분 토너 등 다양한 제형으로 피부 자극을 최소화하는 데 중점을 둡니다[1].\n\n- **가격 대비 성능**: 고가 브랜드(SK2)와 저가 브랜드(코사렉스 등)를 비교할 때, 가격 차이가 크지만 개인 취향과 피부 상태에 따라 선택이 달라집니다[2]. 국내 로션 제품 가격대는 9,900원부터 35,500원까지 다양하며, 성분과 기능에 따라 선택 폭이 넓습니다[3].\n\n- **소비자 사용 현황**: 국내 소비자들은 세안 후 스킨케어로 화장수(77%), 에센스·세럼·앰플(70.3%), 수분 크림(58%) 순으로 많이 사용하며, 이는 제품 선택 시 기능성과 사용감을 중요하게 여긴다는 점을 시사합니다[5].\n\n- **플랫폼별 마케팅 차이**: 올리브영과 다이소는 스킨케어 제품에 집중하는 반면, 무신사와 지그재그는 립 제품에 집중하는 등 유통 채널별로 주력 제품군이 다릅니다[4].\n\n요약하면, 스킨케어 제품과 경쟁 제품 비교 시에는 **성분의 보습 및 진정 효과, 제형의 피부 적합성, 가격 대비 가치, 소비자 선호도**를 종합적으로 고려하는 것이 중요합니다. 일본 제품은 특히 민감하고 건조한 피부에 적합한 보습 중심 제품이 강점이며, 경쟁 제품은 자연 유래 성분과 가격 경쟁력을 내세우는 경우가 많습니다[1][2][3][5].",
+          "search_results": [
+            {
+              "title": "추천하는 일본 스킨케어 아이템 13선 - dokodemo",
+              "url": "https://dokodemo.world/ko/feature/363/",
+              "date": "2025-03-10",
+              "last_updated": "2025-03-25"
+            },
+            {
+              "title": "광고NO❗기초편 '고렴템VS저렴템' 전격 비교 뭘 사야할지 정해 ...",
+              "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE",
+              "date": "2025-01-23",
+              "last_updated": "2025-08-18"
+            },
+            {
+              "title": "(*Eng) 로션 1위는? 25종 비교 추천, 진정, 장벽, 여드름, 민감 피부 ...",
+              "url": "https://www.youtube.com/watch?v=1mTI3wwNih0",
+              "date": "2023-01-14",
+              "last_updated": "2025-08-15"
+            },
+            {
+              "title": "올리브영·다이소는 스킨케어, 무신사·직잭은 립에 집중 - 화장품(cmn)",
+              "url": "https://www.cmn.kr/mobile/sub_view.asp?news_idx=46866",
+              "date": "2025-04-24",
+              "last_updated": "2025-08-13"
+            },
+            {
+              "title": "[소비자 조사보고서(3) - 스킨케어] 사용하는 스킨케어 제품 종류는?",
+              "url": "https://cosinkorea.com/news/article.html?no=47965",
+              "date": "2023-03-23",
+              "last_updated": "2024-12-13"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 201,
+                "end": 204,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 2,
+                "start": 260,
+                "end": 263,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 2,
+                "start": 349,
+                "end": 352,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 1,
+                "start": 426,
+                "end": 429,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 2,
+                "start": 521,
+                "end": 524,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 3,
+                "start": 586,
+                "end": 589,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 5,
+                "start": 720,
+                "end": 723,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              },
+              {
+                "bracket": 4,
+                "start": 818,
+                "end": 821,
+                "url": "https://www.cmn.kr/mobile/sub_view.asp?news_idx=46866"
+              },
+              {
+                "bracket": 1,
+                "start": 1005,
+                "end": 1008,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 2,
+                "start": 1008,
+                "end": 1011,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 3,
+                "start": 1011,
+                "end": 1014,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 5,
+                "start": 1014,
+                "end": 1017,
+                "url": "https://cosinkorea.com/news/article.html?no=47965"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              2,
+              1,
+              2,
+              3,
+              5,
+              4,
+              1,
+              2,
+              3,
+              5
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 4,
+              "3": 2,
+              "5": 2,
+              "4": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.32992085020485823,
+              0.40677951199575063,
+              0.11202102495138894,
+              0.05606074163932156,
+              0.0952178712086806
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 9,
+            "completion_tokens": 633,
+            "total_tokens": 642,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 vs 경쟁 제품 비교",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품과 경쟁 제품을 비교할 때는 **성분, 보습력, 피부 타입 적합성, 사용감, 가격대** 등을 중심으로 평가하는 것이 일반적입니다.\n\n일본 스킨케어 제품은 히알루론산, 세라마이드, 콜라겐 등 보습 성분이 균형 있게 배합되어 있어 건조한 피부에 효과적이며, 무향·무색소·알코올 프리 제품이 많아 민감한 피부에도 적합한 점이 특징입니다[1]. 예를 들어, 젤 타입 클렌징은 자극 없이 메이크업과 노폐물을 제거하면서도 보습을 유지하는 반면, 필링 젤은 각질을 부드럽게 제거해 피부 부담이 적습니다[1].\n\n유튜브 비교 영상에서는 SK2 피테라 에센스와 코스알엑스 갈라토미세스 에센스를 비교하며, SK2는 물 같은 제형으로 가볍고 향이 강한 반면, 코스알엑스는 쫀쫀한 제형에 향이 덜해 개인 취향에 따라 선택이 달라진다고 설명합니다. 가격 차이는 약 10배로, 가성비 측면에서 저렴한 제품이 선호되기도 합니다[2].\n\n또한, 다양한 로션 제품 비교에서는 가격대가 9,900원부터 35,500원까지 다양하며, 성분과 피부 타입에 따라 선택지가 많습니다. 예를 들어, 토니모리 세라마이드 모찌 에멀전은 15,000원대로 보습과 장벽 강화에 중점을 둔 제품입니다[3].\n\n경쟁 제품 대비 자사 제품의 우수성을 강조하는 사례도 있는데, 최신 기술과 성분을 반영해 10년 전 구닥다리 스킨케어 제품과 차별화된 효과를 내는 점을 내세우는 마케팅도 존재합니다[4].\n\n요약하면, 스킨케어 제품과 경쟁 제품 비교 시에는\n\n- **성분과 보습력**: 히알루론산, 세라마이드, 콜라겐 등 보습 성분 함유 여부\n- **피부 타입 적합성**: 민감성, 건성, 지성 등 피부 상태에 맞는 제품 선택\n- **사용감과 향**: 제형(젤, 에센스, 로션)과 향의 유무 및 강도\n- **가격 대비 효과**: 고가 제품과 저가 제품의 성능 차이 및 개인 취향 반영\n\n이 네 가지를 중심으로 비교하는 것이 효과적입니다[1][2][3][4].",
+          "search_results": [
+            {
+              "title": "추천하는 일본 스킨케어 아이템 13선",
+              "url": "https://dokodemo.world/ko/feature/363/",
+              "date": "2025-03-10",
+              "last_updated": "2025-03-25"
+            },
+            {
+              "title": "광고NO❗️기초편 '고렴템VS저렴템' 전격 비교🧐 뭘 사야할지 ...",
+              "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE",
+              "date": "2025-02-20",
+              "last_updated": "2025-08-18"
+            },
+            {
+              "title": "(*Eng) 로션 1위는? 🥇25종 비교 추천, 진정, 장벽, 여드름 ...",
+              "url": "https://www.youtube.com/watch?v=1mTI3wwNih0",
+              "date": "2023-01-14",
+              "last_updated": "2025-08-15"
+            },
+            {
+              "title": "유명한 경쟁 제품 대비 우리 제품 좋다, 구구절절 설명하지 ...",
+              "url": "https://www.threads.com/@usa.mminz/post/DLP1qGTzDLi/%EC%9C%A0%EB%AA%85%ED%95%9C-%EA%B2%BD%EC%9F%81-%EC%A0%9C%ED%92%88-%EB%8C%80%EB%B9%84-%EC%9A%B0%EB%A6%AC-%EC%A0%9C%ED%92%88-%EC%A2%8B%EB%8B%A4%EA%B5%AC%EA%B5%AC%EC%A0%88%EC%A0%88-%EC%84%A4%EB%AA%85%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%ED%92%80%EC%96%B4%EB%B2%84%EB%A6%AC%EB%84%A40-%EC%95%84%EC%A7%81%EB%8F%84-10%EB%85%84%EC%A0%84-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%94%80-%EA%B5%AC%EB%8B%A5%EB%8B%A4%EB%A6%AC%EB%A1%9C-%EB%82%99%EC%9D%B8%EC%B0%8D%EC%96%B4%EB%B2%84%EB%A6%AC%EA%B8%B0-ba-%EC%B0%A8%EC%9D%B4",
+              "date": "2025-06-23",
+              "last_updated": null
+            },
+            {
+              "title": "화장품 정보는 화해 - 화장품 성분과 정보, 리뷰 확인하고 구매 ...",
+              "url": "https://www.hwahae.co.kr",
+              "date": "2025-08-14",
+              "last_updated": "2025-08-18"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 191,
+                "end": 194,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 1,
+                "start": 280,
+                "end": 283,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 2,
+                "start": 454,
+                "end": 457,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 3,
+                "start": 593,
+                "end": 596,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 4,
+                "start": 699,
+                "end": 702,
+                "url": "https://www.threads.com/@usa.mminz/post/DLP1qGTzDLi/%EC%9C%A0%EB%AA%85%ED%95%9C-%EA%B2%BD%EC%9F%81-%EC%A0%9C%ED%92%88-%EB%8C%80%EB%B9%84-%EC%9A%B0%EB%A6%AC-%EC%A0%9C%ED%92%88-%EC%A2%8B%EB%8B%A4%EA%B5%AC%EA%B5%AC%EC%A0%88%EC%A0%88-%EC%84%A4%EB%AA%85%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%ED%92%80%EC%96%B4%EB%B2%84%EB%A6%AC%EB%84%A40-%EC%95%84%EC%A7%81%EB%8F%84-10%EB%85%84%EC%A0%84-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%94%80-%EA%B5%AC%EB%8B%A5%EB%8B%A4%EB%A6%AC%EB%A1%9C-%EB%82%99%EC%9D%B8%EC%B0%8D%EC%96%B4%EB%B2%84%EB%A6%AC%EA%B8%B0-ba-%EC%B0%A8%EC%9D%B4"
+              },
+              {
+                "bracket": 1,
+                "start": 944,
+                "end": 947,
+                "url": "https://dokodemo.world/ko/feature/363/"
+              },
+              {
+                "bracket": 2,
+                "start": 947,
+                "end": 950,
+                "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+              },
+              {
+                "bracket": 3,
+                "start": 950,
+                "end": 953,
+                "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+              },
+              {
+                "bracket": 4,
+                "start": 953,
+                "end": 956,
+                "url": "https://www.threads.com/@usa.mminz/post/DLP1qGTzDLi/%EC%9C%A0%EB%AA%85%ED%95%9C-%EA%B2%BD%EC%9F%81-%EC%A0%9C%ED%92%88-%EB%8C%80%EB%B9%84-%EC%9A%B0%EB%A6%AC-%EC%A0%9C%ED%92%88-%EC%A2%8B%EB%8B%A4%EA%B5%AC%EA%B5%AC%EC%A0%88%EC%A0%88-%EC%84%A4%EB%AA%85%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%ED%92%80%EC%96%B4%EB%B2%84%EB%A6%AC%EB%84%A40-%EC%95%84%EC%A7%81%EB%8F%84-10%EB%85%84%EC%A0%84-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%94%80-%EA%B5%AC%EB%8B%A5%EB%8B%A4%EB%A6%AC%EB%A1%9C-%EB%82%99%EC%9D%B8%EC%B0%8D%EC%96%B4%EB%B2%84%EB%A6%AC%EA%B8%B0-ba-%EC%B0%A8%EC%9D%B4"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              2,
+              3,
+              4,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 2,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.4477659875640735,
+              0.21466822640852348,
+              0.18246799244724493,
+              0.1550977935801582,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 9,
+            "completion_tokens": 605,
+            "total_tokens": 614,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hwahae.co.kr"
+        },
+        {
+          "url": "https://www.threads.com/@usa.mminz/post/DLP1qGTzDLi/%EC%9C%A0%EB%AA%85%ED%95%9C-%EA%B2%BD%EC%9F%81-%EC%A0%9C%ED%92%88-%EB%8C%80%EB%B9%84-%EC%9A%B0%EB%A6%AC-%EC%A0%9C%ED%92%88-%EC%A2%8B%EB%8B%A4%EA%B5%AC%EA%B5%AC%EC%A0%88%EC%A0%88-%EC%84%A4%EB%AA%85%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-%EC%9D%B4%EB%A0%87%EA%B2%8C-%ED%92%80%EC%96%B4%EB%B2%84%EB%A6%AC%EB%84%A40-%EC%95%84%EC%A7%81%EB%8F%84-10%EB%85%84%EC%A0%84-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%94%80-%EA%B5%AC%EB%8B%A5%EB%8B%A4%EB%A6%AC%EB%A1%9C-%EB%82%99%EC%9D%B8%EC%B0%8D%EC%96%B4%EB%B2%84%EB%A6%AC%EA%B8%B0-ba-%EC%B0%A8%EC%9D%B4"
+        },
+        {
+          "url": "https://www.cmn.kr/mobile/sub_view.asp?news_idx=46866"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3aDXjQRO6mE"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1mTI3wwNih0"
+        },
+        {
+          "url": "https://cosinkorea.com/news/article.html?no=47965"
+        },
+        {
+          "url": "https://dokodemo.world/ko/feature/363/"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 7
+      },
+      "query_id": 6,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:04:42.748920"
+    },
+    {
+      "query": "스킨케어 가격대별 추천",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 가격대별 추천",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품은 가격대별로 추천 브랜드와 제품이 다르며, 대략적으로 다음과 같이 구분할 수 있습니다.\n\n**저가 (1만원 이하 ~ 2만원 미만)**  \n- 대표 브랜드: 이니스프리, 에뛰드, 미샤  \n- 추천 제품: 그린티 씨드 세럼(이니스프리), 픽싱 틴트(에뛰드), 타임 레볼루션 에센스(미샤)  \n- 특징: 가성비 좋고 기본적인 보습과 피부 관리에 적합하며, 입문용으로 추천됨[1][4].\n\n**중가 (2만원 ~ 5만원대)**  \n- 대표 브랜드: 라네즈, 닥터자르트, 클리오, Paula’s Choice, 키엘  \n- 추천 제품: 워터뱅크 블루 히알루로닉 크림(라네즈), 시카페어 크림(닥터자르트), 킬 커버 파운웨어 쿠션(클리오), 2% BHA Liquid Exfoliant(Paula’s Choice), Ultra Facial Cream(키엘)  \n- 특징: 피부 진정, 보습, 각질 제거 등 기능성 제품이 많으며, 피부 타입별 맞춤 선택 가능[1][3].\n\n**고가 (5만원 이상, 프리미엄)**  \n- 대표 브랜드: 설화수, 헤라, 숨37°, La Prairie, 라프레리, 뽀아레, 스위스 퍼펙션  \n- 추천 제품: 윤조에센스(설화수), 블랙 쿠션(헤라), 시크릿 에센스(숨37°), Skin Caviar Luxe Cream(La Prairie), 퓨어 골드 레디언스 크림(라프레리), 센테니카 크림(숨37°)  \n- 특징: 고급 원료와 첨단 기술을 사용해 피부 재생, 탄력, 광채 부여에 집중하며, 향과 텍스처, 패키징까지 고급스러운 경험 제공[1][2][3].\n\n요약하면, **저가 제품은 기본 보습과 입문용, 중가는 기능성 및 피부 고민별 맞춤, 고가는 피부 재생과 럭셔리 경험에 초점**을 맞추고 있습니다. 사용 목적과 예산에 따라 적절한 가격대와 브랜드를 선택하는 것이 좋습니다.",
+          "search_results": [
+            {
+              "title": "가격대별 K‑뷰티 브랜드 추천 리스트 - 어디까지해봤어 - 티스토리",
+              "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8",
+              "date": "2025-08-12",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "영양크림 대전 - 가격대별 영양크림 가이드",
+              "url": "https://www.allurekorea.com/2021/08/21/%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%A0%84-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C/",
+              "date": "2021-08-21",
+              "last_updated": "2025-08-13"
+            },
+            {
+              "title": "코스메틱 브랜드 비교: 가격대별 최고의 선택",
+              "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/",
+              "date": "2024-08-21",
+              "last_updated": "2024-09-15"
+            },
+            {
+              "title": "[스킨케어] 1만원 이하 저렴이 화장품 추천 - YouTube",
+              "url": "https://www.youtube.com/watch?v=5Zsbm4oPawU",
+              "date": "2019-02-08",
+              "last_updated": "2025-08-03"
+            },
+            {
+              "title": "가격대별화장품추천리스트(1만 원~10만 원), 화이트데이 선물 고민 끝!",
+              "url": "https://catch-oneis-eye.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84%ED%99%94%EC%9E%A5%ED%92%88%EC%B6%94%EC%B2%9C%EB%A6%AC%EC%8A%A4%ED%8A%B81%EB%A7%8C-%EC%9B%9010%EB%A7%8C-%EC%9B%90-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8D%B0%EC%9D%B4-%EC%84%A0%EB%AC%BC-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%F0%9F%92%9D",
+              "date": "2025-03-14",
+              "last_updated": "2025-06-01"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 213,
+                "end": 216,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 4,
+                "start": 216,
+                "end": 219,
+                "url": "https://www.youtube.com/watch?v=5Zsbm4oPawU"
+              },
+              {
+                "bracket": 1,
+                "start": 478,
+                "end": 481,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 3,
+                "start": 481,
+                "end": 484,
+                "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/"
+              },
+              {
+                "bracket": 1,
+                "start": 762,
+                "end": 765,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 2,
+                "start": 765,
+                "end": 768,
+                "url": "https://www.allurekorea.com/2021/08/21/%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%A0%84-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C/"
+              },
+              {
+                "bracket": 3,
+                "start": 768,
+                "end": 771,
+                "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/"
+              }
+            ],
+            "order": [
+              1,
+              4,
+              1,
+              3,
+              1,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "1": 3,
+              "4": 1,
+              "3": 2,
+              "2": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.49553221078209453,
+              0.09795930594485318,
+              0.21884922450966937,
+              0.187659258763383,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 553,
+            "total_tokens": 561,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 가격대별 추천",
+          "model": "sonar",
+          "answer_text": "스킨케어 제품은 가격대별로 추천 브랜드와 제품이 다르며, 대략적으로 다음과 같이 구분할 수 있습니다.\n\n**저가 (1만원 이하 ~ 2만원 미만)**  \n- 대표 브랜드: 이니스프리, 에뛰드, 미샤  \n- 추천 제품: 그린티 씨드 세럼, 픽싱 틴트, 타임 레볼루션 에센스  \n- 특징: 가성비 좋고 기본적인 보습과 피부 관리에 적합[1][4].\n\n**중가 (2만원 ~ 5만원대)**  \n- 대표 브랜드: 라네즈, 닥터자르트, 클리오, Paula’s Choice, 키엘  \n- 추천 제품: 워터뱅크 블루 히알루로닉 크림, 시카페어 크림, 킬 커버 쿠션, 2% BHA Liquid Exfoliant, Ultra Facial Cream  \n- 특징: 수분 공급, 피부 진정, 각질 제거 등 기능성 제품이 많으며, 피부 타입별 맞춤 선택 가능[1][3].\n\n**고가 (5만원 이상, 프리미엄)**  \n- 대표 브랜드: 설화수, 헤라, 숨37°, La Prairie, 라프레리, 뽀아레, 스위스 퍼펙션  \n- 추천 제품: 윤조에센스, 블랙 쿠션, 시크릿 에센스, Skin Caviar Luxe Cream, 퓨어 골드 레디언스 크림, 센테니카 크림  \n- 특징: 고급 원료와 첨단 기술을 사용해 피부 재생, 탄력 개선, 광채 부여 등 뛰어난 효과 제공. 향, 텍스처, 패키징 등 경험적 가치도 높음[1][2][3].\n\n가격대별로 본인의 피부 상태와 예산에 맞춰 선택하는 것이 중요하며, 중가 제품군에서 기능성과 가성비가 좋은 제품들이 많아 입문자에게 추천됩니다. 프리미엄 제품은 피부 고민이 많거나 특별한 관리가 필요할 때 고려할 만합니다.",
+          "search_results": [
+            {
+              "title": "가격대별 K‑뷰티 브랜드 추천 리스트 - 어디까지해봤어 - 티스토리",
+              "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8",
+              "date": "2025-08-12",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "영양크림 대전 - 가격대별 영양크림 가이드",
+              "url": "https://www.allurekorea.com/2021/08/21/%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%A0%84-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C/",
+              "date": "2021-08-21",
+              "last_updated": "2025-08-13"
+            },
+            {
+              "title": "코스메틱 브랜드 비교: 가격대별 최고의 선택",
+              "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/",
+              "date": "2024-08-21",
+              "last_updated": "2024-09-15"
+            },
+            {
+              "title": "[스킨케어] 1만원 이하 저렴이 화장품 추천",
+              "url": "https://www.youtube.com/watch?v=5Zsbm4oPawU",
+              "date": "2019-02-08",
+              "last_updated": "2025-08-03"
+            },
+            {
+              "title": "가격대별화장품추천리스트(1만 원~10만 원), 화이트데이 선물 ...",
+              "url": "https://catch-oneis-eye.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84%ED%99%94%EC%9E%A5%ED%92%88%EC%B6%94%EC%B2%9C%EB%A6%AC%EC%8A%A4%ED%8A%B81%EB%A7%8C-%EC%9B%9010%EB%A7%8C-%EC%9B%90-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8D%B0%EC%9D%B4-%EC%84%A0%EB%AC%BC-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%F0%9F%92%9D",
+              "date": "2025-03-14",
+              "last_updated": "2025-06-01"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 184,
+                "end": 187,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 4,
+                "start": 187,
+                "end": 190,
+                "url": "https://www.youtube.com/watch?v=5Zsbm4oPawU"
+              },
+              {
+                "bracket": 1,
+                "start": 410,
+                "end": 413,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 3,
+                "start": 413,
+                "end": 416,
+                "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/"
+              },
+              {
+                "bracket": 1,
+                "start": 663,
+                "end": 666,
+                "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+              },
+              {
+                "bracket": 2,
+                "start": 666,
+                "end": 669,
+                "url": "https://www.allurekorea.com/2021/08/21/%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%A0%84-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C/"
+              },
+              {
+                "bracket": 3,
+                "start": 669,
+                "end": 672,
+                "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/"
+              }
+            ],
+            "order": [
+              1,
+              4,
+              1,
+              3,
+              1,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "1": 3,
+              "4": 1,
+              "3": 2,
+              "2": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.49553221078209453,
+              0.09795930594485318,
+              0.21884922450966937,
+              0.187659258763383,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 480,
+            "total_tokens": 488,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.allurekorea.com/2021/08/21/%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EB%8C%80%EC%A0%84-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%98%81%EC%96%91%ED%81%AC%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C/"
+        },
+        {
+          "url": "https://whynotmoney.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-K%E2%80%91%EB%B7%B0%ED%8B%B0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5Zsbm4oPawU"
+        },
+        {
+          "url": "https://catch-oneis-eye.tistory.com/entry/%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84%ED%99%94%EC%9E%A5%ED%92%88%EC%B6%94%EC%B2%9C%EB%A6%AC%EC%8A%A4%ED%8A%B81%EB%A7%8C-%EC%9B%9010%EB%A7%8C-%EC%9B%90-%ED%99%94%EC%9D%B4%ED%8A%B8%EB%8D%B0%EC%9D%B4-%EC%84%A0%EB%AC%BC-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%F0%9F%92%9D"
+        },
+        {
+          "url": "https://www.murir.co.kr/2024/08/21/%EC%BD%94%EC%8A%A4%EB%A9%94%ED%8B%B1-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B9%84%EA%B5%90-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%83%9D/"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 7,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:04:58.794007"
+    },
+    {
+      "query": "스킨케어 입문용 vs 전문가용 비교",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "스킨케어 입문용 vs 전문가용 비교",
+          "model": "sonar",
+          "answer_text": "스킨케어 **입문용 제품**은 주로 피부 기본 건강과 보습, 진정에 초점을 맞추며, 사용법이 간단하고 자극이 적은 성분으로 구성되어 피부 적응을 돕는 데 적합합니다. 반면, **전문가용 제품**은 고기능성 성분을 포함해 피부 개선, 탄력 강화, 노화 방지 등 특정 피부 고민을 집중적으로 관리하는 데 초점이 맞춰져 있습니다.\n\n입문용 스킨케어는 피부의 유수분 밸런스를 맞추고 기본적인 피부 장벽을 강화하는 데 중점을 둡니다. 예를 들어, 마리아갈랑 입문용 기초케어 세트는 클렌저, 토너, 크림 등으로 구성되어 대부분 피부 타입에 무난하며, 수분 공급과 피부 건강 유지에 효과적입니다[1]. 또한, 미모 바이 마몽드 같은 입문용 브랜드는 저자극, 보습, 진정 효과가 뛰어나 민감성 피부에도 적합하며, 가격 부담이 적어 초보자에게 추천됩니다[3].\n\n전문가용 스킨케어는 라 메르, SK-II, 시슬리 등 고가의 명품 브랜드가 대표적이며, 피부 탄력 개선, 장벽 강화, 노화 방지 등 장기적이고 집중적인 피부 개선을 목표로 합니다[2]. 이들은 고농축 활성 성분과 첨단 기술을 활용해 피부 깊숙이 작용하며, 사용법도 보다 세밀하고 단계적입니다.\n\n| 구분       | 주요 특징                          | 대표 브랜드               | 추천 대상 및 목적                      |\n|------------|----------------------------------|--------------------------|-------------------------------------|\n| 입문용     | 저자극, 보습, 진정, 기본 피부 건강 유지 | 마리아갈랑, 미모 바이 마몽드 | 스킨케어 초보자, 민감성 피부, 기본 관리 |\n| 전문가용   | 고기능성, 탄력 강화, 노화 방지, 집중 케어 | 라 메르, SK-II, 시슬리    | 피부 고민이 있는 중급 이상 사용자, 장기적 피부 개선 |\n\n또한, 전문가용 제품은 메이크업과 달리 피부 상태를 근본적으로 개선하는 데 중점을 두며, 입문용 제품은 피부가 민감하거나 처음 스킨케어를 시작하는 사람에게 적합한 기본적인 관리에 초점을 둡니다[2].\n\n따라서 스킨케어 입문자는 자극이 적고 보습 중심의 제품으로 피부 적응과 기본 건강을 다진 후, 피부 고민이 있거나 더 높은 효과를 원할 때 전문가용 제품으로 단계적으로 넘어가는 것이 권장됩니다.",
+          "search_results": [
+            {
+              "title": "마리아갈랑 입문용 기초케어 세트 추천! / 클렌저, 토너, 크림 ...",
+              "url": "https://luckhee.com/article/md-reviews/101/4170/",
+              "date": "2019-01-09",
+              "last_updated": "2025-04-29"
+            },
+            {
+              "title": "명품 화장품, 이건 꼭 사야 돼! - 멋쟁이TV - 티스토리",
+              "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC",
+              "date": "2025-05-24",
+              "last_updated": "2025-05-26"
+            },
+            {
+              "title": "미모 바이 마몽드, 다이소 화장품 입문용으로 추천! - 블루드래고",
+              "url": "https://bluedragoo.tistory.com/13",
+              "date": "2025-07-22",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "홈케어 피부관리기 추천 TOP5, 이것만은 꼭 알고 구매하세요",
+              "url": "https://jisikspoon.com/entry/%ED%99%88%EC%BC%80%EC%96%B4-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP5-%EC%9D%B4%EA%B2%83%EB%A7%8C%EC%9D%80-%EA%BC%AD-%EC%95%8C%EA%B3%A0-%EA%B5%AC%EB%A7%A4%ED%95%98%EC%84%B8%EC%9A%94",
+              "date": "2025-02-01",
+              "last_updated": "2025-05-16"
+            },
+            {
+              "title": "8년차 홈케어 전문가가 알려주는 스킨케어 순서 완전정복",
+              "url": "https://www.youtube.com/watch?v=qtJ4A8u5Su4",
+              "date": "2025-03-22",
+              "last_updated": "2025-07-10"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 325,
+                "end": 328,
+                "url": "https://luckhee.com/article/md-reviews/101/4170/"
+              },
+              {
+                "bracket": 3,
+                "start": 412,
+                "end": 415,
+                "url": "https://bluedragoo.tistory.com/13"
+              },
+              {
+                "bracket": 2,
+                "start": 517,
+                "end": 520,
+                "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC"
+              },
+              {
+                "bracket": 2,
+                "start": 1087,
+                "end": 1090,
+                "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC"
+              }
+            ],
+            "order": [
+              1,
+              3,
+              2,
+              2
+            ],
+            "per_source_count": {
+              "1": 1,
+              "3": 1,
+              "2": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3138116345663516,
+              0.41944847605224955,
+              0.2667398893813988,
+              0.0,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 656,
+            "total_tokens": 668,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "스킨케어 입문용 vs 전문가용 비교",
+          "model": "sonar",
+          "answer_text": "스킨케어 **입문용 제품**은 주로 피부 기초 체력 강화와 보습, 진정에 초점을 맞추며, 사용법이 간단하고 자극이 적어 다양한 피부 타입에 적합합니다. 반면, **전문가용 제품**은 고기능성 성분과 복합적인 피부 개선 효과(탄력, 장벽 강화 등)를 목표로 하며, 피부 상태에 맞춘 맞춤형 사용과 전문 지식이 요구됩니다.\n\n입문용 스킨케어는 예를 들어 마리아갈랑의 입문용 기초케어 세트처럼 클렌저, 토너, 크림 등 기본 제품으로 구성되어 피부 유수분 밸런스를 맞추고 건강한 피부 상태를 유지하는 데 중점을 둡니다. 이런 제품은 민감성, 건성, 지성 등 다양한 피부 타입에 무난하게 사용할 수 있고, 사용법도 간단해 초보자에게 적합합니다[1].\n\n전문가용 스킨케어는 라 메르, SK-II, 시슬리 같은 고가의 명품 브랜드가 대표적이며, 장기적인 피부 개선과 탄력, 피부 장벽 강화 등 복합적인 피부 고민을 해결하는 데 초점을 둡니다. 이들은 고농축 활성 성분과 첨단 기술이 적용되어 피부 상태에 맞춘 맞춤형 관리가 가능하며, 사용법도 보다 세밀한 단계와 주의가 필요합니다[2].\n\n또한, 입문용 제품은 가성비와 접근성이 중요한 반면, 전문가용 제품은 성분의 고급화와 효과의 전문성에 투자하는 경향이 있습니다. 예를 들어, 미모 바이 마몽드 같은 브랜드는 입문용으로 가격 부담 없이 피부 진정과 보습에 효과적인 제품을 제공해 초보자에게 추천됩니다[3].\n\n요약하면,\n\n| 구분       | 주요 특징                          | 대표 브랜드/제품 예시           | 추천 대상 및 목적                      |\n|------------|----------------------------------|-------------------------------|-------------------------------------|\n| 입문용     | 기본 보습, 진정, 사용법 간단      | 마리아갈랑 입문용 세트, 미모 바이 마몽드 | 스킨케어 초보자, 민감성 및 다양한 피부 타입, 가성비 중시 |\n| 전문가용   | 고기능성, 피부 개선 집중, 맞춤형  | 라 메르, SK-II, 시슬리         | 피부 탄력, 장벽 강화, 장기적 피부 개선, 전문 관리 필요 |\n\n이처럼 입문용은 피부 기본 체력과 건강 유지에, 전문가용은 피부 고민별 맞춤 개선에 초점이 맞춰져 있습니다[1][2][3].",
+          "search_results": [
+            {
+              "title": "마리아갈랑 입문용 기초케어 세트 추천! / 클렌저, 토너, 크림 꿀조합 ...",
+              "url": "https://luckhee.com/article/md-reviews/101/4170/",
+              "date": "2019-01-09",
+              "last_updated": "2025-04-29"
+            },
+            {
+              "title": "명품 화장품, 이건 꼭 사야 돼! - 멋쟁이TV - 티스토리",
+              "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC",
+              "date": "2025-05-24",
+              "last_updated": "2025-05-26"
+            },
+            {
+              "title": "미모 바이 마몽드, 다이소 화장품 입문용으로 추천! - 블루드래고",
+              "url": "https://bluedragoo.tistory.com/13",
+              "date": "2025-07-22",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "홈케어 피부관리기 추천 TOP5, 이것만은 꼭 알고 구매하세요",
+              "url": "https://jisikspoon.com/entry/%ED%99%88%EC%BC%80%EC%96%B4-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP5-%EC%9D%B4%EA%B2%83%EB%A7%8C%EC%9D%80-%EA%BC%AD-%EC%95%8C%EA%B3%A0-%EA%B5%AC%EB%A7%A4%ED%95%98%EC%84%B8%EC%9A%94",
+              "date": "2025-02-01",
+              "last_updated": "2025-05-16"
+            },
+            {
+              "title": "8년차 홈케어 전문가가 알려주는 스킨케어 순서 완전정복 - YouTube",
+              "url": "https://www.youtube.com/watch?v=qtJ4A8u5Su4",
+              "date": "2025-03-11",
+              "last_updated": "2025-07-10"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 354,
+                "end": 357,
+                "url": "https://luckhee.com/article/md-reviews/101/4170/"
+              },
+              {
+                "bracket": 2,
+                "start": 541,
+                "end": 544,
+                "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC"
+              },
+              {
+                "bracket": 3,
+                "start": 694,
+                "end": 697,
+                "url": "https://bluedragoo.tistory.com/13"
+              },
+              {
+                "bracket": 1,
+                "start": 1188,
+                "end": 1191,
+                "url": "https://luckhee.com/article/md-reviews/101/4170/"
+              },
+              {
+                "bracket": 2,
+                "start": 1191,
+                "end": 1194,
+                "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC"
+              },
+              {
+                "bracket": 3,
+                "start": 1194,
+                "end": 1197,
+                "url": "https://bluedragoo.tistory.com/13"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              1,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "1": 2,
+              "2": 2,
+              "3": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3887269193391643,
+              0.3304178814382896,
+              0.28085519922254615,
+              0.0,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 649,
+            "total_tokens": 661,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://natural-tv.tistory.com/entry/%EB%AA%85%ED%92%88-%ED%99%94%EC%9E%A5%ED%92%88-%EC%9D%B4%EA%B1%B4-%EA%BC%AD-%EC%82%AC%EC%95%BC-%EB%8F%BC"
+        },
+        {
+          "url": "https://luckhee.com/article/md-reviews/101/4170/"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qtJ4A8u5Su4"
+        },
+        {
+          "url": "https://bluedragoo.tistory.com/13"
+        },
+        {
+          "url": "https://jisikspoon.com/entry/%ED%99%88%EC%BC%80%EC%96%B4-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC%EA%B8%B0-%EC%B6%94%EC%B2%9C-TOP5-%EC%9D%B4%EA%B2%83%EB%A7%8C%EC%9D%80-%EA%BC%AD-%EC%95%8C%EA%B3%A0-%EA%B5%AC%EB%A7%A4%ED%95%98%EC%84%B8%EC%9A%94"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 8,
+      "tags": {
+        "intent": "비교",
+        "domain": "스킨케어"
+      },
+      "processed_at": "2025-08-19T02:05:19.536826"
+    },
+    {
+      "query": "선크림 베스트 추천",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 베스트 추천",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 추천받는 **선크림 베스트 제품**은 다음과 같습니다.\n\n- **아이레시피 마일드 시카 브라이트닝 업 선스크린 SPF50+ PA++++** (50ml, 약 22,000원)  \n- **더샘 유브이 퍼펙션 세이프 베리어 선 크림 SPF50+ PA++++** (50ml×2, 약 26,000원)  \n- **제로이드 데일리 선크림 SPF50+ PA++++** (50ml, 약 32,000원)  \n- **주닥 데일리 마일드 미네랄 선스크린 SPF50+ PA++++** (45ml, 약 34,000원)  \n- **에스쁘아 워터 스플래쉬 선크림 프레쉬 시카 SPF50+ PA++++** (60ml, 약 22,000원)  \n- **아이오페 UV 쉴드 선 앰플 SPF50+ PA+++** (40ml, 약 40,000원)  \n이 제품들은 성분, 기능, 지속력, 화장 잘 먹는 정도 등을 종합 평가한 결과 상위권에 올랐습니다[1].\n\n해외에서 인기가 높은 한국 선크림으로는  \n- **COSRX Aloe Soothing Sun Cream SPF 50+ PA+++** (알로에 성분으로 진정 효과, 백탁 없음)  \n- **Laneige Watery Sun Cream SPF 50+ PA++++** (수분감이 뛰어나고 끈적임 없음)  \n- **Neogen Day-Light Protection Airy Sunscreen SPF 50+ PA+++** (초경량 제형으로 부담 없음)  \n등이 있으며, 미국 아마존과 세포라에서 높은 평점과 리뷰 수를 기록 중입니다[2].\n\n국내 드럭스토어 인기 제품으로는  \n- **니베아 UV 워터 젤 EX**  \n- **비오레 UV 아쿠아리치 라이트업 에센스**  \n- **스킨아쿠아 히알루론 세럼 UV SPF50+ PA++++**  \n- **아네사 퍼펙트 UV 스킨케어 밀크 NA**  \n등이 가성비 좋고 가볍게 바를 수 있는 제품으로 추천됩니다[3].\n\n화해 앱 기준 2025년 실사용자 평점이 높은 선크림 베스트는  \n- 라운드랩 자작나무 수분 선크림 (평점 4.58)  \n- 이즈앤트리 히알루론산 프레쉬 선 세럼 (평점 4.72)  \n- 달바 워터풀 선크림 (평점 4.50)  \n- 에스네이처 아쿠아 365 유브이 선크림 (평점 4.72)  \n- YBK 릴리프 하이드레이션 라이트 썬스크린 (평점 4.73)  \n- 구달 맑은 어성초 진정 수분 선크림 (평점 4.52)  \n- 토리든 다이브인 무기자차 마일드 선크림 (평점 4.55)  \n- 닥터지 그린 마일드 업 선 플러스 (평점 4.24)  \n- 스킨1004마다가스카르 센텔라 히알루-시카 워터핏 선 세럼 (평점 4.74)  \n등입니다. 이들은 모두 SPF50+ PA++++ 등급으로 강",
+          "search_results": [
+            {
+              "title": "(*Eng) 2025 선크림 1위는? 35종 성분, 기능, 지속력, 화 ... - YouTube",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-04-29",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "2025년 드럭스토어 선크림 신제품 - dokodemo",
+              "url": "https://dokodemo.world/ko/feature/12/",
+              "date": "2025-07-29",
+              "last_updated": "2025-08-16"
+            },
+            {
+              "title": "선크림/로션 추천 BEST | 1000만 화해 실사용자 949만 리뷰 ...",
+              "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4272",
+              "date": "2025-08-14",
+              "last_updated": "2025-08-18"
+            },
+            {
+              "title": "올여름 최고의 선크림을 모두 모았습니다 | 보그 코리아 (Vogue Korea)",
+              "url": "https://www.vogue.co.kr/2025/07/11/%EC%98%AC%EC%97%AC%EB%A6%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EB%AA%A8%EB%91%90-%EB%AA%A8%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4/",
+              "date": "2025-07-11",
+              "last_updated": "2025-08-18"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 461,
+                "end": 464,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 2,
+                "start": 758,
+                "end": 761,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 938,
+                "end": 941,
+                "url": "https://dokodemo.world/ko/feature/12/"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "3": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.38872691933916426,
+              0.3304178814382896,
+              0.28085519922254615,
+              0.0,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 800,
+            "total_tokens": 807,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 베스트 추천",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 추천하는 **선크림 베스트 제품**은 다음과 같습니다.\n\n1. **헤라 UV 프로텍터 액티브 선 밤**  \n   - 건성 및 복합성 피부에 적합한 유기자차 스틱 타입  \n   - 물, 땀, 모래, 바닷물에 강한 5중 차단  \n   - 휴대성과 사용성 우수, 가격 38,000원[1]\n\n2. **퍼셀 픽셀바이옴 UV 모이스처라이저**  \n   - 민감성 피부에 좋은 무기자차, 징크옥사이드 사용  \n   - 수분 보호막 생성, 촉촉하고 광채 나는 피부 표현  \n   - 이지 워시 제형으로 세안 부담 적음, 가격 30,000원[1]\n\n3. **COSRX Aloe Soothing Sun Cream SPF 50+ PA+++**  \n   - 알로에 성분으로 진정 효과 뛰어남  \n   - 백탁 현상 없고 빠른 흡수, 민감성 피부 추천  \n   - 미국 아마존에서 별점 4.5/5, 가격 약 14~23달러[2]\n\n4. **Laneige Watery Sun Cream SPF 50+ PA++++**  \n   - 강력한 수분감과 끈적임 없는 사용감  \n   - Sephora 등에서 인기, 별점 4.4/5[2]\n\n5. **Neogen Day-Light Protection Airy Sunscreen SPF 50+ PA+++**  \n   - 초경량 제형, 피부 부담 적음  \n   - K-뷰티 마니아 사이에서 인기, 별점 4.6/5[2]\n\n6. **아이레시피 마일드 시카 브라이트닝 업 선스크린 SPF50+ PA++++**  \n   - 50ml, 22,000원, 피부 진정과 브라이트닝 효과[3]\n\n7. **화해 앱 실사용자 평점 상위 제품**  \n   - 라운드랩 자작나무 수분 선크림 SPF50+/PA++++ (평점 4.58, 25,252명)  \n   - 이즈앤트리 히알루론산 프레쉬 선 세럼 SPF50+/PA++++ (평점 4.72, 1,888명)  \n   - 달바 워터풀 선크림 SPF50+/PA++++ (평점 4.50, 7,398명)[4]\n\n이 중에서 피부 타입과 사용 용도에 따라 선택할 수 있습니다. 예를 들어, 민감성 피부는 퍼셀 픽셀바이옴이나 COSRX 제품이 좋고, 건성 피부는 헤라 선 밤이 적합합니다. 끈적임 없이 촉촉한 제품을 원하면 라네즈나 달바 제품을 추천합니다[1][2][3][4].",
+          "search_results": [
+            {
+              "title": "최고의 남자 선크림을 가려보자, 상황과 타입별 선크림 추천 4",
+              "url": "https://www.gqkorea.co.kr/2025/07/24/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%82%A8%EC%9E%90-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EA%B0%80%EB%A0%A4%EB%B3%B4%EC%9E%90-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%83%80%EC%9E%85%EB%B3%84-%EC%84%A0%ED%81%AC/",
+              "date": "2025-07-24",
+              "last_updated": "2025-07-24"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "(*Eng) 2025 선크림 1위는? 35종 성분, 기능, 지속력, 화 ... - YouTube",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-04-29",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "선크림/로션 추천 BEST | 1000만 화해 실사용자 949만 리뷰 ...",
+              "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4272",
+              "date": "2025-08-14",
+              "last_updated": "2025-08-18"
+            },
+            {
+              "title": "올여름 최고의 선크림을 모두 모았습니다 | 보그 코리아 (Vogue Korea)",
+              "url": "https://www.vogue.co.kr/2025/07/11/%EC%98%AC%EC%97%AC%EB%A6%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EB%AA%A8%EB%91%90-%EB%AA%A8%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4/",
+              "date": "2025-07-11",
+              "last_updated": "2025-08-18"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 165,
+                "end": 168,
+                "url": "https://www.gqkorea.co.kr/2025/07/24/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%82%A8%EC%9E%90-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EA%B0%80%EB%A0%A4%EB%B3%B4%EC%9E%90-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%83%80%EC%9E%85%EB%B3%84-%EC%84%A0%ED%81%AC/"
+              },
+              {
+                "bracket": 1,
+                "start": 304,
+                "end": 307,
+                "url": "https://www.gqkorea.co.kr/2025/07/24/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%82%A8%EC%9E%90-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EA%B0%80%EB%A0%A4%EB%B3%B4%EC%9E%90-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%83%80%EC%9E%85%EB%B3%84-%EC%84%A0%ED%81%AC/"
+              },
+              {
+                "bracket": 2,
+                "start": 457,
+                "end": 460,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 2,
+                "start": 567,
+                "end": 570,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 2,
+                "start": 693,
+                "end": 696,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 782,
+                "end": 785,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 4,
+                "start": 979,
+                "end": 982,
+                "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4272"
+              },
+              {
+                "bracket": 1,
+                "start": 1117,
+                "end": 1120,
+                "url": "https://www.gqkorea.co.kr/2025/07/24/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%82%A8%EC%9E%90-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EA%B0%80%EB%A0%A4%EB%B3%B4%EC%9E%90-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%83%80%EC%9E%85%EB%B3%84-%EC%84%A0%ED%81%AC/"
+              },
+              {
+                "bracket": 2,
+                "start": 1120,
+                "end": 1123,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 1123,
+                "end": 1126,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 4,
+                "start": 1126,
+                "end": 1129,
+                "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4272"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              2,
+              2,
+              2,
+              3,
+              4,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 4,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3910213431581405,
+              0.38391361606474256,
+              0.12165677879844157,
+              0.10340826197867532,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 7,
+            "completion_tokens": 655,
+            "total_tokens": 662,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+        },
+        {
+          "url": "https://hazelmatna.tistory.com/18"
+        },
+        {
+          "url": "https://www.vogue.co.kr/2025/07/11/%EC%98%AC%EC%97%AC%EB%A6%84-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EB%AA%A8%EB%91%90-%EB%AA%A8%EC%95%98%EC%8A%B5%EB%8B%88%EB%8B%A4/"
+        },
+        {
+          "url": "https://dokodemo.world/ko/feature/12/"
+        },
+        {
+          "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=4272"
+        },
+        {
+          "url": "https://www.gqkorea.co.kr/2025/07/24/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%82%A8%EC%9E%90-%EC%84%A0%ED%81%AC%EB%A6%BC%EC%9D%84-%EA%B0%80%EB%A0%A4%EB%B3%B4%EC%9E%90-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%83%80%EC%9E%85%EB%B3%84-%EC%84%A0%ED%81%AC/"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 6
+      },
+      "query_id": 9,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:05:41.229804"
+    },
+    {
+      "query": "선크림 TOP 10",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 TOP 10",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 인기 있고 추천받는 **선크림 TOP 10**은 다음과 같습니다. 이 목록은 한국 내외 소비자 평가, 피부 타입별 추천, 미국 NBC 뉴스 평가 등을 종합한 결과입니다.\n\n| 순위 | 제품명                                   | 특징 및 추천 피부 타입                          | SPF/PA 등급                  |\n|-------|----------------------------------------|---------------------------------------------|-----------------------------|\n| 1위   | 라운드랩 자작나무 수분 선크림           | NBC 뉴스 ‘베스트 얼굴용 선크림 1위’, 수분감 우수, 피부 친화적 | SPF 50+ 이상 (정확 등급 미공개) |\n| 2위   | 이니스프리 트루케어 논나노 선크림       | 논나노 무기자차, 민감성 및 유·소아 사용 가능, 보송한 마무리 | SPF 50+                     |\n| 3위   | AHC 내추럴 퍼펙션 더블쉴드 선스틱       | 선스틱 타입, 지성 피부에 적합, 휴대성 좋음          | SPF 50+                     |\n| 4위   | 닥터지 그린마일드 업 선 플러스           | 병풀, 마데카소사이드 함유, 여드름 피부 추천, 무기자차 | SPF 50+                     |\n| 5위   | 라로슈포제 안뗄리오스 UVM 유브이엑스     | 유기자차, 피부과 추천, 건성 및 민감성 피부에 적합    | SPF 50+                     |\n| 6위   | COSRX Aloe Soothing Sun Cream           | 알로에 성분 진정 효과, 백탁 없음, 민감성 피부 추천    | SPF 50+ PA+++               |\n| 7위   | Laneige Watery Sun Cream                | 촉촉하고 끈적임 없는 수분감, 건성 피부 추천          | SPF 50+ PA++++              |\n| 8위   | Neogen Day-Light Protection Airy Sunscreen | 초경량 제형, 부담 없는 사용감, K-뷰티 인기 제품       | SPF 50+ PA+++               |\n| 9위   | 달바 워터풀 퍼플 톤업 선크림             | 톤업 효과, 수분감, 미백 기능 포함                   | SPF 50+ PA++++              |\n| 10위  | 피지오겔 데일리 모이스쳐 UV 패밀리 썬 로션 | 가성비 좋은 보습 선크림, 가족용 추천                 | SPF 50+ PA+++               |\n\n이 순위는 2025년 3월~6월 기준 유튜브 인기 추천, 미국 소비자 리뷰, 피부과 전문 추천 등을 종합한 결과입니다[1][2][3][4].\n\n특히, **라운드랩 자작나무 수분 선크림**은 미국 NBC 뉴스 ‘베스트 얼굴용 선크림 100’ 평가에서 1위를 차지해 해외에서도 큰 주목을 받고 있습니다[3]. 민감성, 건성, 지성, 여드름 피부 등 다양한 피부 타입에 맞춘 제품들이 포함되어 있어 자신의 피부 상태에 맞는 선크림을 선택할 수 있습니다.\n\n가격대는 1만 원대부터 3만 원대까지 다양하며, 무기자차(물리적 차단제)와 유기자차(화학적 차",
+          "search_results": [
+            {
+              "title": "2025년 가성비 좋은 선크림 추천순위 TOP10 - YouTube",
+              "url": "https://www.youtube.com/watch?v=YpI3znL26MI",
+              "date": "2025-06-03",
+              "last_updated": "2025-08-09"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "대반전…미국 '베스트 선크림 톱100' 평가서 1위 차지한 뜻밖의 '한국 ...",
+              "url": "https://www.wikitree.co.kr/articles/1058053",
+              "date": "2025-06-22",
+              "last_updated": "2025-06-25"
+            },
+            {
+              "title": "2025 선크림 순위 TOP10｜지성·건성·민감성 피부별 BEST 선크림 추천",
+              "url": "https://himinimi.tistory.com/entry/%F0%9F%8C%9E2025-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%88%9C%EC%9C%84-TOP10%EF%BD%9C%EC%A7%80%EC%84%B1%C2%B7%EA%B1%B4%EC%84%B1%C2%B7%EB%AF%BC%EA%B0%90%EC%84%B1-%ED%94%BC%EB%B6%80%EB%B3%84-BEST-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C",
+              "date": "2025-04-07",
+              "last_updated": "2025-07-31"
+            },
+            {
+              "title": "선크림 추천 순위 (2025년) - 리뷰나라",
+              "url": "https://mynewgoods.com/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-%EC%88%9C%EC%9C%84/",
+              "date": "2024-03-25",
+              "last_updated": "2025-05-13"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 1511,
+                "end": 1514,
+                "url": "https://www.youtube.com/watch?v=YpI3znL26MI"
+              },
+              {
+                "bracket": 2,
+                "start": 1514,
+                "end": 1517,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 1517,
+                "end": 1520,
+                "url": "https://www.wikitree.co.kr/articles/1058053"
+              },
+              {
+                "bracket": 4,
+                "start": 1520,
+                "end": 1523,
+                "url": "https://himinimi.tistory.com/entry/%F0%9F%8C%9E2025-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%88%9C%EC%9C%84-TOP10%EF%BD%9C%EC%A7%80%EC%84%B1%C2%B7%EA%B1%B4%EC%84%B1%C2%B7%EB%AF%BC%EA%B0%90%EC%84%B1-%ED%94%BC%EB%B6%80%EB%B3%84-BEST-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C"
+              },
+              {
+                "bracket": 3,
+                "start": 1612,
+                "end": 1615,
+                "url": "https://www.wikitree.co.kr/articles/1058053"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4,
+              3
+            ],
+            "per_source_count": {
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.26964125915726994,
+              0.22919507028367947,
+              0.3355702322790921,
+              0.1655934382799584,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 800,
+            "total_tokens": 808,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 TOP 10",
+          "model": "sonar",
+          "answer_text": "2025년 기준으로 인기 있고 추천받는 **선크림 TOP 10**은 다음과 같습니다. 한국과 미국 시장 모두에서 인정받는 제품들이 포함되어 있으며, 피부 타입별로도 다양하게 추천됩니다.\n\n| 순위 | 제품명                                   | 특징 및 추천 피부 타입                          | SPF/PA 등급                  | 가격대 (원 또는 달러)          |\n|-------|----------------------------------------|---------------------------------------------|-----------------------------|-----------------------------|\n| 1     | 라운드랩 자작나무 수분 선크림           | NBC 뉴스 미국 베스트 얼굴용 선크림 1위, 수분감 우수, 피부 친화적 | SPF 50+                     | 약 14,000원 (국내 기준)       |\n| 2     | 이니스프리 트루케어 논나노 선크림       | 논나노 무기자차, 민감성 및 유·소아 사용 가능, 보송한 마무리       | SPF 50+                     | 약 10,000원대                |\n| 3     | AHC 내추럴 퍼펙션 더블쉴드 선스틱       | 선스틱 타입, 지성 피부에 적합, 휴대성 좋음                      | SPF 50+                     | 약 10,000원대                |\n| 4     | 닥터지 그린마일드 업 선 플러스           | 병풀, 마데카소사이드 함유, 여드름 피부에 추천, 무기자차          | SPF 50+                     | 약 15,000원대                |\n| 5     | 라로슈포제 안뗄리오스 UVM 유브이엑스     | 유기자차, 피부과 추천, 건성 및 민감성 피부에 적합                | SPF 50+                     | 약 30,000원대                |\n| 6     | 피지오겔 데일리 모이스쳐 UV 패밀리 썬 로션 | 가성비 좋은 데일리 선크림, 가족용 추천                          | SPF 50+ PA+++               | 약 14,000원                 |\n| 7     | 더페이스샵 내추럴선 에코 파워 롱래스팅 선크림 | 가성비 좋고 지속력 우수                                        | SPF 50+                     | 약 9,400원                  |\n| 8     | 달바 워터풀 퍼플 톤업 선크림             | 톤업 효과, 수분감, 피부톤 보정                                  | SPF 50+ PA++++              | 약 17,000원                 |\n| 9     | 이니스프리 톤업 노세범 선스크린 EX       | 톤업 및 피지 조절, 가벼운 사용감                                | SPF 50+ PA++++              | 약 10,000원                 |\n| 10    | COSRX Aloe Soothing Sun Cream           | 알로에 성분 진정 효과, 민감성 피부에 적합, 백탁 없음             | SPF 50+ PA+++               | 약 $14 (50ml)               |\n| -     | Laneige Watery Sun Cream                 | 수분감 뛰어나고 끈적임 없음, 촉촉한 마무리                       | SPF 50+ PA++++              | 약 $28-$32 (50ml)           |\n| -     | Neogen Day-Light Protection Airy Sunscreen | 초경량 제형, 부담 없는 사용감, K-뷰티 인기 제품                  | SPF 50+ PA+++               | 약 $18-",
+          "search_results": [
+            {
+              "title": "2025년 가성비 좋은 선크림 추천순위 TOP10 - YouTube",
+              "url": "https://www.youtube.com/watch?v=YpI3znL26MI",
+              "date": "2025-06-03",
+              "last_updated": "2025-08-09"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "대반전…미국 '베스트 선크림 톱100' 평가서 1위 차지한 뜻밖의 '한국 ...",
+              "url": "https://www.wikitree.co.kr/articles/1058053",
+              "date": "2025-06-22",
+              "last_updated": "2025-06-25"
+            },
+            {
+              "title": "2025 선크림 순위 TOP10｜지성·건성·민감성 피부별 BEST 선크림 추천",
+              "url": "https://himinimi.tistory.com/entry/%F0%9F%8C%9E2025-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%88%9C%EC%9C%84-TOP10%EF%BD%9C%EC%A7%80%EC%84%B1%C2%B7%EA%B1%B4%EC%84%B1%C2%B7%EB%AF%BC%EA%B0%90%EC%84%B1-%ED%94%BC%EB%B6%80%EB%B3%84-BEST-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C",
+              "date": "2025-04-07",
+              "last_updated": "2025-07-31"
+            },
+            {
+              "title": "선크림 추천 순위 (2025년) - 리뷰나라",
+              "url": "https://mynewgoods.com/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-%EC%88%9C%EC%9C%84/",
+              "date": "2024-03-25",
+              "last_updated": "2025-05-13"
+            }
+          ],
+          "citations": {
+            "mentions": [],
+            "order": [],
+            "per_source_count": {}
+          },
+          "px_pawc": {
+            "per_source": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "sum": 0.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 800,
+            "total_tokens": 808,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://himinimi.tistory.com/entry/%F0%9F%8C%9E2025-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%88%9C%EC%9C%84-TOP10%EF%BD%9C%EC%A7%80%EC%84%B1%C2%B7%EA%B1%B4%EC%84%B1%C2%B7%EB%AF%BC%EA%B0%90%EC%84%B1-%ED%94%BC%EB%B6%80%EB%B3%84-BEST-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C"
+        },
+        {
+          "url": "https://hazelmatna.tistory.com/18"
+        },
+        {
+          "url": "https://www.wikitree.co.kr/articles/1058053"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YpI3znL26MI"
+        },
+        {
+          "url": "https://mynewgoods.com/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-%EC%88%9C%EC%9C%84/"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 10,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:06:07.604895"
+    },
+    {
+      "query": "선크림 사용자 리뷰 총정리",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 사용자 리뷰 총정리",
+          "model": "sonar",
+          "answer_text": "2024~2025년 기준으로 다양한 피부 타입과 용도에 맞춘 선크림 사용자 리뷰를 종합하면 다음과 같습니다.\n\n**지성 피부용 선크림**은 오일 컨트롤 기능이 있는 제품이 인기가 많으며, 발림성이 가볍고 마무리가 뽀송한 제품이 선호됩니다. 예를 들어, 셀리맥스 오일 컨트롤 라이트 선크림은 유기자차와 무기자차 혼합으로 발림성이 좋고, 지성 피부에 적합해 개기름 걱정 없이 사용할 수 있다는 평가가 있습니다[1].\n\n**민감성 피부용 선크림** 중에서는 COSRX Aloe Soothing Sun Cream SPF 50+ PA+++가 알로에 성분으로 진정 효과가 뛰어나고 백탁 현상 없이 빠르게 흡수되어 좋은 반응을 얻고 있습니다. Amazon에서 10,000개 이상의 리뷰와 별점 4.5/5를 기록할 정도로 신뢰받는 제품입니다[2].\n\n**건성 피부용 선크림**은 촉촉하고 유분감이 적당한 제품이 추천되며, Laneige Watery Sun Cream SPF 50+ PA++++가 수분감이 뛰어나면서 끈적임 없이 촉촉한 사용감을 제공해 인기가 높습니다. Sephora에서 약 3,000개 리뷰, 별점 4.4/5를 받았습니다[2].\n\n**피부 트러블이나 여드름 피부**에는 자극이 적고 부드럽게 발리는 제품이 선호되며, 라운드랩 자작나무 수 선크림이 5년 이상 꾸준히 사용된 경험담과 함께 추천되고 있습니다[3].\n\n**기능과 지속력 면에서**는 화장과의 궁합, 지속력, 눈 자극 여부 등이 중요한 평가 요소입니다. Mamonde Calming Shot Azulene Sun Cream은 수분감이 많아 눈에 들어가면 자극이 있을 수 있으나, 보습력이 뛰어납니다. BRTC Mild Sun Cream은 고농도 자외선 차단 성분과 진정 성분이 포함되어 있어 건조한 피부에 적합하나, 지속력은 보통 수준입니다[4].\n\n**가격대와 구매처**도 다양하며, 미국과 한국에서 인기 있는 제품들은 Amazon, Sephora, YesStyle 등에서 구매 가능하고, 가격은 대략 14~32달러(50ml 기준) 사이입니다[2].\n\n요약하면, 사용자 리뷰는 피부 타입별로 맞춤형 선크림을 추천하며, 발림성, 마무리감, 자극 여부, 지속력, 가격 대비 성능 등을 종합적으로 고려한 평가가 많습니다. 특히 유기자차와 무기자차 혼합 제품, 알로에 및 진정 성분 포함 제품, 오일 컨트롤 기능 제품이 각각 지성, 민감성, 건성 피부에 좋은 반응을 얻고 있습니다[1][2][3][4].",
+          "search_results": [
+            {
+              "title": "골라드릴게요!! (2024 지성,민감성,건성 선크림 총정리✅)",
+              "url": "https://www.youtube.com/watch?v=pN0C7aRobCs",
+              "date": "2024-04-11",
+              "last_updated": "2025-07-03"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "(광고 ❌) 의사가 직접 써보고 고른 피부 좋아지는 선크림 5 ...",
+              "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8",
+              "date": "2025-04-21",
+              "last_updated": "2025-07-03"
+            },
+            {
+              "title": "(*Eng) 2025 선크림 1위는?🥇 35종 성분, 기능, 지속력, 화 ...",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-05-21",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "[SUB]최신🥇내돈내산💸데일리 선크림 7 비교추천! 백화점 ...",
+              "url": "https://www.youtube.com/watch?v=cJuARLnipQE",
+              "date": "2024-03-21",
+              "last_updated": "2025-07-11"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 226,
+                "end": 229,
+                "url": "https://www.youtube.com/watch?v=pN0C7aRobCs"
+              },
+              {
+                "bracket": 2,
+                "start": 406,
+                "end": 409,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 2,
+                "start": 572,
+                "end": 575,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 674,
+                "end": 677,
+                "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8"
+              },
+              {
+                "bracket": 4,
+                "start": 896,
+                "end": 899,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 2,
+                "start": 1010,
+                "end": 1013,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 1,
+                "start": 1195,
+                "end": 1198,
+                "url": "https://www.youtube.com/watch?v=pN0C7aRobCs"
+              },
+              {
+                "bracket": 2,
+                "start": 1198,
+                "end": 1201,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 1201,
+                "end": 1204,
+                "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8"
+              },
+              {
+                "bracket": 4,
+                "start": 1204,
+                "end": 1207,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              2,
+              3,
+              4,
+              2,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 2,
+              "2": 4,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.25721061370753207,
+              0.4364415254745448,
+              0.16559343827995837,
+              0.1407544225379646,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 705,
+            "total_tokens": 717,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 사용자 리뷰 총정리",
+          "model": "sonar",
+          "answer_text": "2024~2025년 기준으로 다양한 피부 타입별 선크림 사용자 리뷰를 종합하면 다음과 같습니다.\n\n- **지성 피부용 선크림**: 셀리맥스 오일 컨트롤 라이트 선크림이 유기자차와 무기자차의 장점을 섞어 발림성이 좋고, 마무리가 뽀송해 지성 피부에 적합하다는 평가가 많습니다. 개기름 폭발하는 지성 피부에 특히 추천됩니다[1].\n\n- **건성 피부용 선크림**: 촉촉하고 유분감이 적당한 제품이 선호되며, 라네즈 워터리 선크림이 수분감이 뛰어나고 끈적임 없이 촉촉하다는 긍정적 리뷰가 많습니다[2].\n\n- **민감성 피부용 선크림**: COSRX 알로에 수딩 선크림이 진정 효과가 뛰어나고 백탁 없이 빠르게 흡수되어 민감성 피부에 적합하다는 평가가 있습니다[2].\n\n- **사용감과 발림성**: 부드럽고 로션처럼 발리는 제품이 인기가 많으며, 백탁 현상이 적고 끈적임이 없는 제품이 선호됩니다. 라운드랩 자작나무 수 선크림은 5년 이상 꾸준히 사용한 리뷰어가 있을 정도로 만족도가 높습니다[3].\n\n- **기능과 지속력**: 화장과의 궁합이 좋고 자연스러운 광택을 주는 제품이 인기가 있으며, 자주 덧바르는 것이 권장되는 제품도 있습니다. 건성이나 민감성 피부용은 보습과 진정 성분이 포함된 제품이 좋다는 의견이 많습니다[4].\n\n- **인기 제품별 평점과 판매량**: COSRX, Laneige, Neogen 제품은 아마존과 세포라 등에서 수천 개 이상의 리뷰와 4.4~4.6점대의 높은 평점을 기록하며 인기를 입증했습니다[2].\n\n요약하면, 사용자들은 피부 타입에 맞는 선크림을 선택하며, 발림성, 마무리감, 보습력, 자극 여부 등을 중요하게 평가합니다. 특히 지성 피부는 뽀송한 마무리, 건성 피부는 촉촉함, 민감성 피부는 진정 효과가 있는 제품을 선호하는 경향이 뚜렷합니다. 인기 제품으로는 셀리맥스 오일 컨트롤, COSRX 알로에 수딩, 라네즈 워터리, 라운드랩 자작나무 수 선크림 등이 있습니다[1][2][3][4].",
+          "search_results": [
+            {
+              "title": "골라드릴게요!! (2024 지성,민감성,건성 선크림 총정리✅)",
+              "url": "https://www.youtube.com/watch?v=pN0C7aRobCs",
+              "date": "2024-04-11",
+              "last_updated": "2025-07-03"
+            },
+            {
+              "title": "미국에서 난리 난 한국 썬크림 10종 - 피부별 추천제품 완벽 정리!",
+              "url": "https://hazelmatna.tistory.com/18",
+              "date": "2025-03-27",
+              "last_updated": "2025-06-16"
+            },
+            {
+              "title": "(광고 ❌) 의사가 직접 써보고 고른 피부 좋아지는 선크림 5 ...",
+              "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8",
+              "date": "2025-04-21",
+              "last_updated": "2025-07-03"
+            },
+            {
+              "title": "(*Eng) 2025 선크림 1위는?🥇 35종 성분, 기능, 지속력, 화 ...",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-05-21",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "[SUB]최신🥇내돈내산💸데일리 선크림 7 비교추천! 백화점 ...",
+              "url": "https://www.youtube.com/watch?v=cJuARLnipQE",
+              "date": "2024-03-21",
+              "last_updated": "2025-07-11"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 178,
+                "end": 181,
+                "url": "https://www.youtube.com/watch?v=pN0C7aRobCs"
+              },
+              {
+                "bracket": 2,
+                "start": 274,
+                "end": 277,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 2,
+                "start": 366,
+                "end": 369,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 496,
+                "end": 499,
+                "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8"
+              },
+              {
+                "bracket": 4,
+                "start": 626,
+                "end": 629,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 2,
+                "start": 740,
+                "end": 743,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 1,
+                "start": 953,
+                "end": 956,
+                "url": "https://www.youtube.com/watch?v=pN0C7aRobCs"
+              },
+              {
+                "bracket": 2,
+                "start": 956,
+                "end": 959,
+                "url": "https://hazelmatna.tistory.com/18"
+              },
+              {
+                "bracket": 3,
+                "start": 959,
+                "end": 962,
+                "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8"
+              },
+              {
+                "bracket": 4,
+                "start": 962,
+                "end": 965,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              2,
+              3,
+              4,
+              2,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 2,
+              "2": 4,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.25721061370753207,
+              0.4364415254745448,
+              0.16559343827995837,
+              0.1407544225379646,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 630,
+            "total_tokens": 642,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=pN0C7aRobCs"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+        },
+        {
+          "url": "https://hazelmatna.tistory.com/18"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cJuARLnipQE"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9eKeRX-gmO8"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 11,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:06:25.358939"
+    },
+    {
+      "query": "선크림 색상별 특징/추천",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 색상별 특징/추천",
+          "model": "sonar",
+          "answer_text": "선크림 색상별 특징과 추천은 다음과 같습니다.\n\n- **무색/투명 선크림**: 무향, 무색으로 부담 없이 사용할 수 있어 모든 피부 타입에 무난하며, 특히 민감하거나 화장 위에 덧바르기 좋습니다. 끈적임이 적고 촉촉한 제품이 많아 건성 피부에 적합한 경우가 많습니다[1].\n\n- **톤업 선크림 (핑크, 베이지 등)**: 피부 톤을 자연스럽게 밝히고 균일하게 만들어주는 효과가 있습니다. 핑크 톤업 선크림은 피부를 생기 있고 화사하게 보이게 하며, 잡티나 칙칙함을 커버하는 데 도움됩니다. 베이지 톤업은 피부색 보정과 함께 자연스러운 메이크업 베이스 역할을 하기도 합니다. 다만, 시간이 지나면서 유분감이 느껴질 수 있어 지성 피부보다는 건성이나 복합성 피부에 추천됩니다[1][2][4].\n\n- **화이트/크림 색상 선크림**: 물리적 차단제(무기자차)가 포함된 경우가 많아 백탁 현상이 있을 수 있으나, 최근에는 백탁과 유분을 줄인 제품도 출시되어 호불호가 줄어들고 있습니다. 크림 제형은 보습력이 좋지만 발림성이 다소 뻑뻑할 수 있습니다[3].\n\n- **추천 제품 예시**:\n  - *더마블록 톤업 선크림* (핑크 톤업, 촉촉한 혼합자차, 건성 피부 추천)[1]\n  - *셀퓨전씨 레이저 썬스크린* (무기+유기자차 혼합, 백탁 없음, 민감 피부 적합)[2]\n  - *에스트라 더마 UV365 레드 진정 톤업 선크림* (핑크빛 톤업, 피부 진정 효과)[2][4]\n\n요약하면, **톤업 선크림은 피부 톤 보정과 생기 부여에 좋고, 무색 선크림은 부담 없이 데일리 사용하기 적합하며, 크림 타입은 보습과 물리적 차단에 강점이 있으나 백탁이 있을 수 있습니다**. 피부 타입과 원하는 마무리감에 따라 선택하는 것이 중요합니다.",
+          "search_results": [
+            {
+              "title": "다이소 선크림 추천 TOP3, 피부 타입별 10종 비교 정리! - 지식 한스푼",
+              "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC",
+              "date": "2025-03-08",
+              "last_updated": "2025-06-07"
+            },
+            {
+              "title": "선크림 피부타입별 추천 제품 총정리 - 소소한일상",
+              "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+              "date": "2025-04-10",
+              "last_updated": "2025-04-11"
+            },
+            {
+              "title": "자외선 차단제 - 나무위키",
+              "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C",
+              "date": "2025-07-31",
+              "last_updated": "2025-01-01"
+            },
+            {
+              "title": "(*Eng) 2023 선크림 1위는? 성분, 기능, 지속력, 화잘먹 선블록 추천 l ...",
+              "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y",
+              "date": "2023-05-13",
+              "last_updated": "2025-07-05"
+            },
+            {
+              "title": "선크림 유형에 대한 완벽한 가이드: 스킨케어 브랜드에 맞는 올바른 ...",
+              "url": "https://web.blackbirdskincare.com/ko/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%9E%90%EC%99%B8%EC%84%A0-%EC%B0%A8%EB%8B%A8%EC%A0%9C-%EC%9C%A0%ED%98%95--%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%A5%BC-%EC%98%AC%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%84%A0%ED%83%9D%ED%95%98%EC%84%B8%EC%9A%94/",
+              "date": "2023-10-26",
+              "last_updated": "2025-03-05"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 148,
+                "end": 151,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 1,
+                "start": 375,
+                "end": 378,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 2,
+                "start": 378,
+                "end": 381,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 4,
+                "start": 381,
+                "end": 384,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 3,
+                "start": 526,
+                "end": 529,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 1,
+                "start": 593,
+                "end": 596,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 2,
+                "start": 646,
+                "end": 649,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 2,
+                "start": 701,
+                "end": 704,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 4,
+                "start": 704,
+                "end": 707,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              2,
+              4,
+              3,
+              1,
+              2,
+              2,
+              4
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 3,
+              "4": 2,
+              "3": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.4477659875640735,
+              0.2772497253231401,
+              0.1019035195027341,
+              0.17308076761005248,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 569,
+            "total_tokens": 581,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 색상별 특징/추천",
+          "model": "sonar",
+          "answer_text": "선크림 색상별 특징과 추천은 다음과 같습니다.\n\n- **무색/투명 선크림**: 무향, 무색으로 부담 없이 사용할 수 있으며, 촉촉한 발림성이 특징입니다. 주로 수정 화장용이나 얼굴용으로 적합하며, 끈적임이 있을 수 있어 지성 피부보다는 건성 피부에 더 맞습니다[1].\n\n- **톤업 선크림 (핑크, 베이지 등)**: 자연스러운 톤업 효과로 피부를 밝고 균일하게 연출합니다. 핑크 톤업 선크림은 피부에 생기를 주고 잡티 커버에 도움을 주며, 백탁 현상이 적어 부담 없이 사용 가능합니다. 다만, 시간이 지나면서 유분감이 느껴질 수 있어 건성 피부에 추천됩니다[1][2][4].\n\n- **베이지 톤업 선크림**: 피부 톤을 자연스럽게 보정해주며, 파운데이션 대용으로도 사용 가능해 메이크업 베이스로 적합합니다. 도자기결 표현에 도움을 주는 제품도 있습니다[4].\n\n- **레드/핑크빛 진정 톤업 선크림**: 피부 진정 성분이 포함되어 민감성 피부에도 적합하며, 피부를 생기 있게 표현합니다[2][4].\n\n- **크림 타입 선크림**: 유분이 많고 제형이 뻑뻑한 편이며, 물리적 차단제가 중심이라 백탁 현상이 심할 수 있습니다. 하지만 최근에는 백탁과 유분을 줄인 제품도 출시되어 호불호가 줄어들고 있습니다[3].\n\n- **로션/밀크 타입 선크림**: 묽은 제형으로 보습 효과가 있으며, 화학적 차단제가 많아 발림성이 좋고 가볍게 마무리됩니다[3].\n\n추천 제품 예시는 다음과 같습니다.\n\n| 색상/타입          | 제품명 및 특징                                                                                   |\n|--------------------|------------------------------------------------------------------------------------------------|\n| 무색/투명          | 다이소 스틱 타입 선크림 - 무향 무색, 촉촉한 발림성, 휴대성 좋음[1]                              |\n| 핑크 톤업          | 더마블록 톤업 선크림 - 자연스러운 핑크 톤업, 촉촉한 혼합자차, 건성 피부 추천[1]                 |\n| 레드 진정 톤업     | 에스트라 더마 UV365 레드 진정 톤업 선크림 - 피부 진정, 생기 있는 피부 표현, 민감 피부 적합[2][4] |\n| 베이지 톤업        | 넘버즈인 도자기결 파데스킵 톤업 베이지 - 자연스러운 피부 보정, 메이크업 베이스로 사용 가능[4]     |\n| 크림 타입          | 일반 크림 선크림 - 유분 많고 백탁 심할 수 있으나 보습력 좋음[3]                                 |\n| 로션/밀크 타입     | 화학적 차단제 중심, 가볍고 산뜻한 마무리[3]                                                    |\n\n선크림 선택 시 피부 타입과 원하는 마무리감(촉촉함, 산뜻함, 톤업 효과 등)을 고려해 색상과 제형을 선택하는 것이 중",
+          "search_results": [
+            {
+              "title": "다이소 선크림 추천 TOP3, 피부 타입별 10종 비교 정리! - 지식 한스푼",
+              "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC",
+              "date": "2025-03-08",
+              "last_updated": "2025-06-07"
+            },
+            {
+              "title": "선크림 피부타입별 추천 제품 총정리 - 소소한일상",
+              "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+              "date": "2025-04-10",
+              "last_updated": "2025-04-11"
+            },
+            {
+              "title": "자외선 차단제 - 나무위키",
+              "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C",
+              "date": "2025-07-31",
+              "last_updated": "2025-01-01"
+            },
+            {
+              "title": "(*Eng) 2023 선크림 1위는? 성분, 기능, 지속력, 화잘먹 선블록 추천 l ...",
+              "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y",
+              "date": "2023-05-13",
+              "last_updated": "2025-07-05"
+            },
+            {
+              "title": "선크림 유형에 대한 완벽한 가이드: 스킨케어 브랜드에 맞는 올바른 ...",
+              "url": "https://web.blackbirdskincare.com/ko/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%9E%90%EC%99%B8%EC%84%A0-%EC%B0%A8%EB%8B%A8%EC%A0%9C-%EC%9C%A0%ED%98%95--%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%A5%BC-%EC%98%AC%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%84%A0%ED%83%9D%ED%95%98%EC%84%B8%EC%9A%94/",
+              "date": "2023-10-26",
+              "last_updated": "2025-03-05"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 145,
+                "end": 148,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 1,
+                "start": 311,
+                "end": 314,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 2,
+                "start": 314,
+                "end": 317,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 4,
+                "start": 317,
+                "end": 320,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 4,
+                "start": 420,
+                "end": 423,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 2,
+                "start": 495,
+                "end": 498,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 4,
+                "start": 498,
+                "end": 501,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 3,
+                "start": 616,
+                "end": 619,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 3,
+                "start": 692,
+                "end": 695,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 1,
+                "start": 1008,
+                "end": 1011,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 1,
+                "start": 1107,
+                "end": 1110,
+                "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 2,
+                "start": 1203,
+                "end": 1206,
+                "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+              },
+              {
+                "bracket": 4,
+                "start": 1206,
+                "end": 1209,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 4,
+                "start": 1282,
+                "end": 1285,
+                "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+              },
+              {
+                "bracket": 3,
+                "start": 1347,
+                "end": 1350,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 3,
+                "start": 1425,
+                "end": 1428,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              }
+            ],
+            "order": [
+              1,
+              1,
+              2,
+              4,
+              4,
+              2,
+              4,
+              3,
+              3,
+              1,
+              1,
+              2,
+              4,
+              4,
+              3,
+              3
+            ],
+            "per_source_count": {
+              "1": 4,
+              "2": 3,
+              "4": 5,
+              "3": 4
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.36918617727996644,
+              0.21607617406230079,
+              0.12690128343247947,
+              0.2878363652252532,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 800,
+            "total_tokens": 812,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=NFsF8oCzO8Y"
+        },
+        {
+          "url": "https://s4lover.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EC%A0%9C%ED%92%88-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+        },
+        {
+          "url": "https://jisikspoon.com/entry/%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%B6%94%EC%B2%9C-TOP3-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-10%EC%A2%85-%EB%B9%84%EA%B5%90-%EC%A0%95%EB%A6%AC"
+        },
+        {
+          "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+        },
+        {
+          "url": "https://web.blackbirdskincare.com/ko/%EC%B5%9C%EA%B3%A0%EC%9D%98-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%9E%90%EC%99%B8%EC%84%A0-%EC%B0%A8%EB%8B%A8%EC%A0%9C-%EC%9C%A0%ED%98%95--%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%A5%BC-%EC%98%AC%EB%B0%94%EB%A5%B4%EA%B2%8C-%EC%84%A0%ED%83%9D%ED%95%98%EC%84%B8%EC%9A%94/"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 12,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:06:55.469042"
+    },
+    {
+      "query": "선크림 기능 비교표",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 기능 비교표",
+          "model": "sonar",
+          "answer_text": "선크림은 주로 자외선 차단 기능에 따라 SPF와 PA 지수로 구분되며, 제형별로도 특징이 다릅니다. \n\n- **SPF (Sun Protection Factor)**는 자외선 B(UVB)를 차단하는 정도를 나타내며, 숫자가 클수록 차단 효과가 큽니다. 예를 들어 SPF15는 자외선 양을 1/15로 줄여주고, SPF50 이상은 매우 강한 차단 효과를 제공합니다[2].  \n- **PA (Protection grade of UVA)**는 자외선 A(UVA) 차단 등급으로 +, ++, +++로 표시하며, +가 많을수록 차단 효과가 큽니다[2].\n\n제형별 특징은 다음과 같습니다[1]:\n\n|제형|특징|차단제 종류|사용감|\n|-|-|-|-|\n|크림|가장 보편적, 유분 많고 뻑뻑함, 물리적 차단제 중심, 백탁 현상 있음|물리적 또는 혼합|무거운 느낌, 바르기 까다로울 수 있음|\n|로션|크림보다 묽고 보습 효과 있음, 주로 화학적 차단제|화학적|가볍고 부드럽게 발림|\n|밀크(선플루이드)|로션보다 더 묽고 가벼움, 거의 물과 같음|화학적|아주 가볍고 산뜻함|\n|젤|점성 있음, 젤 타입 수분크림과 비슷|화학적|수분감 있고 산뜻함, 흔들면 제형 분리 가능|\n\n2024~2025년 인기 선크림 제품들은 대부분 SPF50+ PA++++ 등급으로 매우 높은 자외선 차단 효과를 제공하며, 톤업, 수분 공급, 무기자차(물리적 차단제)와 유기자차(화학적 차단제) 혼합 등 다양한 기능을 갖추고 있습니다[3][4].\n\n요약하면, 선크림 선택 시 SPF와 PA 지수를 확인하고, 피부 타입과 사용감에 맞는 제형(크림, 로션, 밀크, 젤)을 고르는 것이 중요합니다. 높은 SPF가 반드시 크게 차이나지 않으므로(예: SPF30과 50 차이는 2%p 미만)[1], 자신의 활동 환경과 피부 상태에 맞춰 적절한 제품을 선택하는 것이 좋습니다.",
+          "search_results": [
+            {
+              "title": "자외선 차단제",
+              "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C",
+              "date": "2025-07-31",
+              "last_updated": "2025-01-01"
+            },
+            {
+              "title": "[비교공감 제2012-6호] 자외선차단제",
+              "url": "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=00916327&page=1&row=100&searchCnsmrClId=&searchCnsmrClType=&upperProductClId=&searchGbn=HIT_CO&cntntsNm=&upperCntntsNm=&rnum=99&infoTyIdList=&cntntsId=00000566&infoRealmIdList=&infoPrdlstIdList=&searchRange=searchRangeAll&searchKeyword=&searchPageCnt=10",
+              "date": "2012-07-22",
+              "last_updated": "2025-08-17"
+            },
+            {
+              "title": "(*Eng) 2024 선크림 1위는?🥇성분, 기능, 화잘먹 업그레이드 ...",
+              "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w",
+              "date": "2024-05-08",
+              "last_updated": "2025-08-04"
+            },
+            {
+              "title": "(*Eng) 2025 선크림 1위는?🥇 35종 성분, 기능, 지속력, 화 ...",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-05-21",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "피부과 전문의가 직접하는 자외선차단제 제형별 비교!ㅣ ...",
+              "url": "https://www.youtube.com/watch?v=1wYPCOijFus",
+              "date": "2022-10-07",
+              "last_updated": "2025-07-02"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 2,
+                "start": 200,
+                "end": 203,
+                "url": "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=00916327&page=1&row=100&searchCnsmrClId=&searchCnsmrClType=&upperProductClId=&searchGbn=HIT_CO&cntntsNm=&upperCntntsNm=&rnum=99&infoTyIdList=&cntntsId=00000566&infoRealmIdList=&infoPrdlstIdList=&searchRange=searchRangeAll&searchKeyword=&searchPageCnt=10"
+              },
+              {
+                "bracket": 2,
+                "start": 298,
+                "end": 301,
+                "url": "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=00916327&page=1&row=100&searchCnsmrClId=&searchCnsmrClType=&upperProductClId=&searchGbn=HIT_CO&cntntsNm=&upperCntntsNm=&rnum=99&infoTyIdList=&cntntsId=00000566&infoRealmIdList=&infoPrdlstIdList=&searchRange=searchRangeAll&searchKeyword=&searchPageCnt=10"
+              },
+              {
+                "bracket": 1,
+                "start": 320,
+                "end": 323,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 3,
+                "start": 718,
+                "end": 721,
+                "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w"
+              },
+              {
+                "bracket": 4,
+                "start": 721,
+                "end": 724,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 1,
+                "start": 857,
+                "end": 860,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              }
+            ],
+            "order": [
+              2,
+              2,
+              1,
+              3,
+              4,
+              1
+            ],
+            "per_source_count": {
+              "2": 2,
+              "1": 2,
+              "3": 1,
+              "4": 1
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.28085519922254615,
+              0.4455322857755465,
+              0.1478986567577878,
+              0.12571385824411963,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 570,
+            "total_tokens": 578,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 기능 비교표",
+          "model": "sonar",
+          "answer_text": "선크림(자외선차단제)은 제형별로 기능과 사용감에 차이가 있으며, 주요 제형은 크림, 로션, 밀크, 젤, 스틱, 쿠션, 스프레이 등이 있다.\n\n- **크림**: 가장 보편적이며 유분이 많고 제형이 뻑뻑해 바르기 까다로울 수 있다. 주로 물리적 차단제가 중심이며 백탁 현상이 심한 편이다. 최근에는 백탁과 유분을 줄인 제품도 많다[1][4].\n\n- **로션**: 크림보다 묽고 보습 효과가 있으며, 주로 화학적 차단제가 많아 발림성이 좋다[1][4].\n\n- **밀크(선플루이드)**: 로션보다 더 묽고 가볍게 발리며, 화학적 차단제가 주로 사용된다[1].\n\n- **젤**: 점성이 약간 있는 제형으로 수분감이 많고 화학적 차단제가 주로 쓰인다. 물방울이 터지는 제품도 있다[1].\n\n- **스틱**: 고체 형태로 휴대가 편리하며, 국소 부위에 바르기 좋다. 보통 물리적 차단제가 많아 백탁이 있을 수 있다[4].\n\n- **쿠션**: 메이크업과 겸용으로 사용 가능하며, 가볍고 톤업 효과가 있는 제품이 많다[4][2][3].\n\n- **스프레이**: 간편하게 뿌릴 수 있어 야외 활동 시 편리하지만, 고르게 바르기 어려울 수 있다[4].\n\n기능별로는 SPF(자외선B 차단 지수)와 PA(자외선A 차단 등급)가 중요하며, SPF 15와 30, 50 간 차이는 크지 않으나 SPF 50 이상이 자외선 차단에 더 효과적이다[1]. 또한, 물리적 차단제(무기자차)는 피부 자극이 적고 백탁이 있으나, 화학적 차단제(유기자차)는 발림성이 좋고 백탁이 적다[1][2][3].\n\n2024~2025년 인기 선크림 제품들은 주로 SPF50+ PA++++ 등급이며, 보습, 톤업, 무기자차, 비건 제품 등 다양한 기능을 갖추고 있다[2][3].\n\n요약하면, **선크림 제형별 기능 비교는 발림성, 차단 방식(물리/화학), 백탁 현상, 보습감, 휴대성 등에서 차이가 있으며, 사용 목적과 피부 타입에 맞게 선택하는 것이 중요**하다[1][4].",
+          "search_results": [
+            {
+              "title": "자외선 차단제 - 나무위키",
+              "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C",
+              "date": "2025-07-31",
+              "last_updated": "2025-01-01"
+            },
+            {
+              "title": "(*Eng) 2024 선크림 1위는? 성분, 기능, 화잘먹 업그레이드템 추천 I ...",
+              "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w",
+              "date": "2024-05-08",
+              "last_updated": "2025-08-04"
+            },
+            {
+              "title": "(*Eng) 2025 선크림 1위는? 35종 성분, 기능, 지속력, 화 ... - YouTube",
+              "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE",
+              "date": "2025-04-29",
+              "last_updated": "2025-08-11"
+            },
+            {
+              "title": "피부과 전문의가 직접하는 자외선차단제 제형별 비교!ㅣ선크림 선스틱 ...",
+              "url": "https://www.youtube.com/watch?v=1wYPCOijFus",
+              "date": "2022-10-07",
+              "last_updated": "2025-07-02"
+            },
+            {
+              "title": "Comparative analysis of 11 sunscreens! 1st place sunscreen?",
+              "url": "https://www.youtube.com/watch?v=8GulhBnjcME",
+              "date": "2023-06-04",
+              "last_updated": "2025-08-07"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 182,
+                "end": 185,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 185,
+                "end": 188,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              },
+              {
+                "bracket": 1,
+                "start": 243,
+                "end": 246,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 246,
+                "end": 249,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              },
+              {
+                "bracket": 1,
+                "start": 304,
+                "end": 307,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 1,
+                "start": 374,
+                "end": 377,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 448,
+                "end": 451,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              },
+              {
+                "bracket": 4,
+                "start": 504,
+                "end": 507,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              },
+              {
+                "bracket": 2,
+                "start": 507,
+                "end": 510,
+                "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w"
+              },
+              {
+                "bracket": 3,
+                "start": 510,
+                "end": 513,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 4,
+                "start": 572,
+                "end": 575,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              },
+              {
+                "bracket": 1,
+                "start": 677,
+                "end": 680,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 1,
+                "start": 749,
+                "end": 752,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 2,
+                "start": 752,
+                "end": 755,
+                "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w"
+              },
+              {
+                "bracket": 3,
+                "start": 755,
+                "end": 758,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 2,
+                "start": 843,
+                "end": 846,
+                "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w"
+              },
+              {
+                "bracket": 3,
+                "start": 846,
+                "end": 849,
+                "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+              },
+              {
+                "bracket": 1,
+                "start": 954,
+                "end": 957,
+                "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 957,
+                "end": 960,
+                "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+              }
+            ],
+            "order": [
+              1,
+              4,
+              1,
+              4,
+              1,
+              1,
+              4,
+              4,
+              2,
+              3,
+              4,
+              1,
+              1,
+              2,
+              3,
+              2,
+              3,
+              1,
+              4
+            ],
+            "per_source_count": {
+              "1": 7,
+              "4": 6,
+              "2": 3,
+              "3": 3
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.481073169114211,
+              0.07555793584788291,
+              0.06422424547070046,
+              0.3791446495672057,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 8,
+            "completion_tokens": 620,
+            "total_tokens": 628,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.001,
+              "request_cost": 0.005,
+              "total_cost": 0.006
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=1b-i4cIl4lE"
+        },
+        {
+          "url": "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=00916327&page=1&row=100&searchCnsmrClId=&searchCnsmrClType=&upperProductClId=&searchGbn=HIT_CO&cntntsNm=&upperCntntsNm=&rnum=99&infoTyIdList=&cntntsId=00000566&infoRealmIdList=&infoPrdlstIdList=&searchRange=searchRangeAll&searchKeyword=&searchPageCnt=10"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8GulhBnjcME"
+        },
+        {
+          "url": "https://namu.wiki/w/%EC%9E%90%EC%99%B8%EC%84%A0%20%EC%B0%A8%EB%8B%A8%EC%A0%9C"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1wYPCOijFus"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ToU4W1FJ4-w"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 6
+      },
+      "query_id": 13,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:07:12.341960"
+    },
+    {
+      "query": "선크림 사이즈/규격 가이드",
+      "samples": [
+        {
+          "sample_id": 0,
+          "query": "선크림 사이즈/규격 가이드",
+          "model": "sonar",
+          "answer_text": "선크림의 적정 사용량은 **성인 얼굴 전체에 약 0.7~0.8g, 또는 500원 동전 크기(약 2mg/cm²) 정도**가 권장됩니다. 이는 얼굴 크기 약 370cm² 기준으로 산출된 양이며, 이 정도 양을 발라야 선크림에 표시된 자외선 차단 효과를 제대로 얻을 수 있습니다[1][2][3][4].\n\n구체적으로:\n\n- **얼굴 크기와 양**: 평균 얼굴 면적은 약 370cm²로, 이 면적에 2mg/cm² 기준으로 바르면 약 0.7~0.8g이 필요합니다. 이는 CD 3장 크기 정도 면적에 해당하는 양입니다[1][4].\n\n- **500원 동전 크기**: 일반적으로 500원 동전 크기만큼 덜어 얼굴 전체에 골고루 펴 바르는 것이 적당한 양으로 알려져 있습니다[2][3].\n\n- **선크림 용량과 사용 횟수**: 보통 50ml 용량의 선크림 한 통은 약 70회 정도 얼굴에 바를 수 있는 분량입니다[1].\n\n- **바르는 시기와 방법**: 외출 15~30분 전에 바르고, 땀이나 물에 의해 지워질 경우 2~3시간마다 덧발라야 효과적입니다. 목, 귀, 손등 등 햇빛에 노출되는 부위도 꼼꼼히 발라야 합니다[2][3].\n\n- **실제 사용량 문제**: 조사에 따르면 실제로는 선크림 사용자 중 약 8%만이 권장량을 사용하며, 대부분은 이보다 적게 발라 자외선 차단 효과가 떨어지는 경우가 많습니다[4].\n\n이 가이드를 참고하여 적정량을 바르고, 자외선 차단 효과를 최대화하는 것이 중요합니다.",
+          "search_results": [
+            {
+              "title": "피부과 의사가 알려주는 선크림의 모든 것. 내 피부에 맞는 ...",
+              "url": "https://www.youtube.com/watch?v=Qoopd5hAR78",
+              "date": "2023-04-17",
+              "last_updated": "2025-07-31"
+            },
+            {
+              "title": "선크림 얼마나 발라야할까? 500원 동전 크기? 선크림 잘 바르는 법",
+              "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95",
+              "date": "2024-05-14",
+              "last_updated": "2025-03-09"
+            },
+            {
+              "title": "2025년 여름 선크림, 피부 타입별 추천 및 사용법 가이드",
+              "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C",
+              "date": "2025-07-30",
+              "last_updated": "2025-08-07"
+            },
+            {
+              "title": "선크림 사용자 8%만 정량 사용, 한국 평균 0.7~0.8g 사용해야 - 장업신문",
+              "url": "https://www.jangup.com/news/articleView.html?idxno=82319",
+              "date": "2021-03-26",
+              "last_updated": "2025-04-08"
+            },
+            {
+              "title": "선크림 가지각색… 내게 맞는 제품 고르려면? [뷰티시크릿]",
+              "url": "https://m.health.chosun.com/svc/news_view.html?contid=2022060802103",
+              "date": "2022-06-09",
+              "last_updated": "2025-07-16"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 152,
+                "end": 155,
+                "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+              },
+              {
+                "bracket": 2,
+                "start": 155,
+                "end": 158,
+                "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95"
+              },
+              {
+                "bracket": 3,
+                "start": 158,
+                "end": 161,
+                "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 161,
+                "end": 164,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              },
+              {
+                "bracket": 1,
+                "start": 282,
+                "end": 285,
+                "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+              },
+              {
+                "bracket": 4,
+                "start": 285,
+                "end": 288,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              },
+              {
+                "bracket": 2,
+                "start": 367,
+                "end": 370,
+                "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95"
+              },
+              {
+                "bracket": 3,
+                "start": 370,
+                "end": 373,
+                "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+              },
+              {
+                "bracket": 1,
+                "start": 444,
+                "end": 447,
+                "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+              },
+              {
+                "bracket": 2,
+                "start": 559,
+                "end": 562,
+                "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95"
+              },
+              {
+                "bracket": 3,
+                "start": 562,
+                "end": 565,
+                "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 665,
+                "end": 668,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4,
+              1,
+              4,
+              2,
+              3,
+              1,
+              2,
+              3,
+              4
+            ],
+            "per_source_count": {
+              "1": 3,
+              "2": 3,
+              "3": 3,
+              "4": 3
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3138116345663515,
+              0.2551009810825777,
+              0.21683583392019107,
+              0.21425155043087965,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 435,
+            "total_tokens": 447,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        },
+        {
+          "sample_id": 1,
+          "query": "선크림 사이즈/규격 가이드",
+          "model": "sonar",
+          "answer_text": "선크림을 얼굴 전체에 바를 때 적정 사용량은 **약 0.7~0.8g, 즉 500원 동전 크기 정도**가 권장됩니다. 이는 평균 얼굴 면적 약 370cm²에 2mg/cm² 기준으로 산출된 양으로, 자외선 차단 효과를 제대로 내기 위한 최소량입니다[1][2][3][4].\n\n구체적으로:\n- 얼굴 전체에 500원 동전 크기(약 0.7~0.8g)를 골고루 펴 바르는 것이 이상적입니다.\n- 목, 귀, 손등 등 햇빛에 노출되는 부위에도 꼼꼼히 발라야 합니다.\n- 외출 최소 15~30분 전에 발라 피부에 흡수시키고, 2~3시간마다 덧발라야 효과가 유지됩니다.\n- 선크림 50ml 한 통은 약 70회 정도 얼굴에 바를 수 있는 분량입니다[1][3][4].\n\n실제로는 많은 사용자가 이 권장량보다 적게 바르는 경향이 있어, 자외선 차단 효과가 떨어질 수 있으니 주의가 필요합니다[4].\n\n요약하면, 선크림 사이즈/규격 가이드로는 **얼굴 전체에 500원 동전 크기(0.7~0.8g) 정도를 바르는 것이 표준이며, 충분한 양과 올바른 바르는 방법이 중요**합니다.",
+          "search_results": [
+            {
+              "title": "피부과 의사가 알려주는 선크림의 모든 것. 내 피부에 맞는 ...",
+              "url": "https://www.youtube.com/watch?v=Qoopd5hAR78",
+              "date": "2023-04-17",
+              "last_updated": "2025-07-31"
+            },
+            {
+              "title": "선크림 얼마나 발라야할까? 500원 동전 크기? 선크림 잘 바르는 법",
+              "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95",
+              "date": "2024-05-14",
+              "last_updated": "2025-03-09"
+            },
+            {
+              "title": "2025년 여름 선크림, 피부 타입별 추천 및 사용법 가이드",
+              "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C",
+              "date": "2025-07-30",
+              "last_updated": "2025-08-07"
+            },
+            {
+              "title": "선크림 사용자 8%만 정량 사용, 한국 평균 0.7~0.8g 사용해야 - 장업신문",
+              "url": "https://www.jangup.com/news/articleView.html?idxno=82319",
+              "date": "2021-03-26",
+              "last_updated": "2025-04-08"
+            },
+            {
+              "title": "선크림 가지각색… 내게 맞는 제품 고르려면? [뷰티시크릿]",
+              "url": "https://m.health.chosun.com/svc/news_view.html?contid=2022060802103",
+              "date": "2022-06-09",
+              "last_updated": "2025-07-16"
+            }
+          ],
+          "citations": {
+            "mentions": [
+              {
+                "bracket": 1,
+                "start": 136,
+                "end": 139,
+                "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+              },
+              {
+                "bracket": 2,
+                "start": 139,
+                "end": 142,
+                "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95"
+              },
+              {
+                "bracket": 3,
+                "start": 142,
+                "end": 145,
+                "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 145,
+                "end": 148,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              },
+              {
+                "bracket": 1,
+                "start": 350,
+                "end": 353,
+                "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+              },
+              {
+                "bracket": 3,
+                "start": 353,
+                "end": 356,
+                "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+              },
+              {
+                "bracket": 4,
+                "start": 356,
+                "end": 359,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              },
+              {
+                "bracket": 4,
+                "start": 428,
+                "end": 431,
+                "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+              }
+            ],
+            "order": [
+              1,
+              2,
+              3,
+              4,
+              1,
+              3,
+              4,
+              4
+            ],
+            "per_source_count": {
+              "1": 2,
+              "2": 1,
+              "3": 2,
+              "4": 3
+            }
+          },
+          "px_pawc": {
+            "per_source": [
+              0.3138116345663516,
+              0.17525544943156368,
+              0.24045157196666428,
+              0.2704813440354205,
+              0.0
+            ],
+            "sum": 1.0
+          },
+          "usage": {
+            "prompt_tokens": 12,
+            "completion_tokens": 334,
+            "total_tokens": 346,
+            "search_context_size": "low",
+            "cost": {
+              "input_tokens_cost": 0.0,
+              "output_tokens_cost": 0.0,
+              "request_cost": 0.005,
+              "total_cost": 0.005
+            }
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://caculater.tistory.com/entry/%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%96%BC%EB%A7%88%EB%82%98-%EB%B0%9C%EB%9D%BC%EC%95%BC%ED%95%A0%EA%B9%8C-500%EC%9B%90-%EB%8F%99%EC%A0%84-%ED%81%AC%EA%B8%B0-%EC%84%A0%ED%81%AC%EB%A6%BC-%EC%9E%98-%EB%B0%94%EB%A5%B4%EB%8A%94-%EB%B2%95"
+        },
+        {
+          "url": "https://m.health.chosun.com/svc/news_view.html?contid=2022060802103"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Qoopd5hAR78"
+        },
+        {
+          "url": "https://shoppinginsight.tistory.com/entry/2025%EB%85%84-%EC%97%AC%EB%A6%84-%EC%84%A0%ED%81%AC%EB%A6%BC-%ED%94%BC%EB%B6%80-%ED%83%80%EC%9E%85%EB%B3%84-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B0%80%EC%9D%B4%EB%93%9C"
+        },
+        {
+          "url": "https://www.jangup.com/news/articleView.html?idxno=82319"
+        }
+      ],
+      "stats": {
+        "successful_samples": 2,
+        "unique_sources": 5
+      },
+      "query_id": 14,
+      "tags": {
+        "intent": "비교",
+        "domain": "선크림"
+      },
+      "processed_at": "2025-08-19T02:07:25.979525"
+    }
+  ]
+}

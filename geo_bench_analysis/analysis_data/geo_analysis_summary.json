@@ -1,0 +1,166 @@
+{
+  "overview": {
+    "total_analyzed_pairs": 500,
+    "successful_crawls": 437,
+    "average_composite_similarity": 0.3974401247069379,
+    "schema_usage_rate": 0.638
+  },
+  "similarity_analysis": {
+    "sim_title": {
+      "mean": 0.5214661518745124,
+      "std": 0.2965158805125074,
+      "median": 0.6297804415225983,
+      "min": -0.12011567503213882,
+      "max": 0.9729516506195068,
+      "q25": 0.2980455681681633,
+      "q75": 0.744343712925911
+    },
+    "sim_meta": {
+      "mean": 0.28451086236070844,
+      "std": 0.3129976290176466,
+      "median": 0.0,
+      "min": -0.0751427710056305,
+      "max": 0.8770766258239746,
+      "q25": 0.0,
+      "q75": 0.5940155237913132
+    },
+    "sim_og_title": {
+      "mean": 0.4489698880575597,
+      "std": 0.3258877630534057,
+      "median": 0.5640783607959747,
+      "min": -0.05751295015215874,
+      "max": 0.9729516506195068,
+      "q25": 0.0,
+      "q75": 0.7237893342971802
+    },
+    "sim_og_desc": {
+      "mean": 0.25025616998132316,
+      "std": 0.3020730961127423,
+      "median": 0.0,
+      "min": -0.0751427710056305,
+      "max": 0.8770766258239746,
+      "q25": 0.0,
+      "q75": 0.552866205573082
+    },
+    "sim_h1": {
+      "mean": 0.4810292688891602,
+      "std": 0.30017878219100225,
+      "median": 0.5874180793762207,
+      "min": -0.09591443836688995,
+      "max": 0.965213418006897,
+      "q25": 0.22931958734989166,
+      "q75": 0.7201889157295227
+    },
+    "sim_jsonld": {
+      "mean": 0.27795567417144773,
+      "std": 0.31206160047029446,
+      "median": 0.0,
+      "min": -0.09002064913511276,
+      "max": 0.9275805950164795,
+      "q25": 0.0,
+      "q75": 0.5847713947296143
+    }
+  },
+  "optimal_lengths": {
+    "high_similarity_group": {
+      "avg_title_length": 59.01587301587302,
+      "avg_meta_length": 179.42857142857142,
+      "avg_h1_count": 0.0,
+      "avg_content_length": 16524.285714285714,
+      "schema_usage_rate": 0.8253968253968254
+    },
+    "low_similarity_group": {
+      "avg_title_length": 41.05347593582888,
+      "avg_meta_length": 214.39839572192514,
+      "avg_h1_count": 0.0,
+      "avg_content_length": 19822.75935828877,
+      "schema_usage_rate": 0.5748663101604278
+    }
+  },
+  "schema_impact": {
+    "schema_vs_no_schema": {
+      "with_schema_avg_sim": 0.49393675807419707,
+      "without_schema_avg_sim": 0.22737147252928225,
+      "t_statistic": 14.76560813748315,
+      "p_value": 3.48834957354283e-41,
+      "significant": true
+    },
+    "popular_schema_types": {
+      "Article": 172,
+      "BreadcrumbList": 49,
+      "NewsArticle": 46,
+      "Organization": 28,
+      "ImageObject": 20,
+      "SiteNavigationElement": 18,
+      "WebSite": 14,
+      "FAQPage": 13,
+      "VideoObject": 12,
+      "WebPage": 12
+    }
+  },
+  "domain_performance": {
+    "top_performing_domains": {
+      "www.investopedia.com": {
+        "count": 3,
+        "mean": 0.634,
+        "std": 0.054,
+        "median": 0.664
+      },
+      "miraculousladybug.fandom.com": {
+        "count": 3,
+        "mean": 0.631,
+        "std": 0.032,
+        "median": 0.65
+      },
+      "www.tvguide.com": {
+        "count": 4,
+        "mean": 0.62,
+        "std": 0.039,
+        "median": 0.628
+      },
+      "www.britannica.com": {
+        "count": 8,
+        "mean": 0.597,
+        "std": 0.096,
+        "median": 0.591
+      },
+      "marvelcinematicuniverse.fandom.com": {
+        "count": 4,
+        "mean": 0.535,
+        "std": 0.0,
+        "median": 0.535
+      },
+      "next-episode.net": {
+        "count": 3,
+        "mean": 0.526,
+        "std": 0.01,
+        "median": 0.526
+      },
+      "www.gotquestions.org": {
+        "count": 4,
+        "mean": 0.521,
+        "std": 0.136,
+        "median": 0.536
+      },
+      "orange-is-the-new-black.fandom.com": {
+        "count": 3,
+        "mean": 0.501,
+        "std": 0.01,
+        "median": 0.507
+      },
+      "www.imdb.com": {
+        "count": 3,
+        "mean": 0.5,
+        "std": 0.141,
+        "median": 0.467
+      },
+      "www.rottentomatoes.com": {
+        "count": 3,
+        "mean": 0.473,
+        "std": 0.251,
+        "median": 0.564
+      }
+    },
+    "domain_count": 17
+  }
+}
